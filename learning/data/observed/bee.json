@@ -1,0 +1,76 @@
+{
+  "label": "bee",
+  "source": [
+    {
+      "sha256": "ca13f23ae5761fa0f8668a8b1597163d8ea2aeaf3d58926ad8753ca7f0e40764",
+      "url": "https://archive.org/details/mariojrmatos_free_stock_footage_animals_bee_on_yellow_flower",
+      "license": "CC BY 3.0",
+      "author": "Mário J.R. Matos"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 4.25,
+      "asset": 0,
+      "seen": "A bee with a fuzzy body and translucent wings is perched on a vibrant yellow flower, its legs gripping the petals as it collects nectar.",
+      "target": "C"
+    },
+    {
+      "id": 2,
+      "at": 6.29,
+      "asset": 0,
+      "seen": "A bee perches on a vibrant yellow flower, its wings slightly blurred, amidst slender green stems and buds in a natural setting.",
+      "target": "C"
+    },
+    {
+      "id": 3,
+      "at": 8.33,
+      "asset": 0,
+      "seen": "A bee perches on a vibrant yellow flower, its wings slightly blurred, amidst green stems and buds in a natural setting.",
+      "target": "C"
+    },
+    {
+      "id": 4,
+      "at": 10.37,
+      "asset": 0,
+      "seen": "A bee perches on a vibrant yellow flower, its wings slightly blurred, amidst green stems and buds in a natural setting.",
+      "target": "C"
+    },
+    {
+      "id": 5,
+      "at": 13.09,
+      "asset": 0,
+      "seen": "A bee perches on a vibrant yellow flower, its wings slightly blurred, amidst slender green stems and buds in a natural setting.",
+      "target": "C"
+    },
+    {
+      "id": 6,
+      "at": 15.47,
+      "asset": 0,
+      "seen": "A bee is perched on a vibrant yellow flower, its wings slightly blurred, amidst slender green stems and buds in a natural setting.",
+      "target": "C"
+    },
+    {
+      "id": 7,
+      "at": 16.83,
+      "asset": 0,
+      "seen": "A single yellow flower blooms with slender green stems, set against a blurred natural background.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 19.21,
+      "asset": 0,
+      "seen": "A single yellow flower blooms with slender green stems, set against a blurred natural background.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 21.59,
+      "asset": 0,
+      "seen": "A single yellow flower blooms with vibrant petals, accompanied by buds and another flower in the background, set against a blurred natural backdrop.",
+      "target": "C"
+    }
+  ]
+}

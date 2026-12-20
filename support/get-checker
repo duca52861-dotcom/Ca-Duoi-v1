@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Optional local claim triage. No Hugging Face login, code execution or runtime changes."""
+import hashlib, subprocess, json, os
+from pathlib import Path
+os.umask(0o077)
+repo='MoritzLaurer/mDeBERTa-v3-base-mnli-xnli'
+rev='8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c'
+data=Path(os.environ.get('CADUOI_DATA',Path.home()/'Library/Application Support/CaDuoi'))
+folder=data/'Models.noindex'/'mDeBERTa-NLI'
+spec={'tokenizer.json':(16331396,'3aca3ce69a0a35aeb144a52c4f1d41c4246b8785f8f398315cc8fb6b24057810'),'onnx/model_quantized.onnx':(338679133,'27c39e884c14b03cf46cfc5485971b6db70ff330220d93dfe729c63fde43af0e')}
+folder.mkdir(parents=True,exist_ok=True)
+def ok(f,size,sha):
+    if not f.is_file() or f.is_symlink() or f.stat().st_size!=size:return False
+    h=hashlib.sha256()
+    with f.open('rb') as src:
+        for part in iter(lambda:src.read(1048576),b''):h.update(part)
+    return h.hexdigest()==sha
+for name,(size,sha) in spec.items():
+    out=folder/Path(name).name
+    if ok(out,size,sha):continue
+    part=out.with_suffix(out.suffix+'.part')
+    if part.is_symlink() or out.is_symlink():raise SystemExit('Cần thư mục tệp thông thường.')
+    if part.exists() and part.stat().st_size>=size and not ok(part,size,sha):part.unlink()
+    if not ok(part,size,sha):
+        print(name,size,flush=True)
+        subprocess.run(['/usr/bin/curl','-q','--proto','=https','--proto-redir','=https','-fLsS','--retry','3','--max-time','1700','--max-filesize',str(size),'--connect-timeout','15','-C','-','-o',part,f'https://huggingface.co/{repo}/resolve/{rev}/{name}'],check=True)
+    if not ok(part,size,sha):raise SystemExit('Bản tải chưa trùng khớp.')
+    part.replace(out)
+(folder/'verified.json').write_text(json.dumps({'repo':repo,'revision':rev,'files':spec},indent=2)+'\n')
+print('Đã kiểm tra hai tệp trên SSD.')

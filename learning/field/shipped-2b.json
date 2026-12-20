@@ -1,0 +1,122 @@
+{
+  "base": "mlx-community/Qwen3.5-2B-4bit",
+  "modelRevision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+  "task": "shot framing from descriptions",
+  "labels": "CWX",
+  "config": {
+    "rank": 8,
+    "dropout": 0.0,
+    "scale": 8.0,
+    "keys": [
+      "mlp.up_proj",
+      "mlp.gate_proj",
+      "mlp.down_proj"
+    ]
+  },
+  "dataHash": {
+    "train": "9eeeef1181a8f05dc9b45a010dafdfa72e14d5ac7856169ba93ac639b1660c4b",
+    "valid": "05bd788bd5a6521361116e31d8bb276c8c87e31b61c1ca1818bcb89233e34c49",
+    "test": "41ef973ca556df79f3a0aa1bd02f9144b6f7eccecd4f41bd0605560ce3ae26df"
+  },
+  "version": "field-2",
+  "data": "Original scenarios and descriptions from five sources. Editorial labels, no votes.",
+  "examples": 212,
+  "epochs": 65,
+  "bestEpoch": 63,
+  "peakMiB": 1342,
+  "seconds": 47.13,
+  "before": {
+    "test": {
+      "count": 36,
+      "correct": 12,
+      "loss": 1.19734,
+      "matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+    }
+  },
+  "after": {
+    "test": {
+      "count": 36,
+      "correct": 31,
+      "loss": 0.47046,
+      "matrix": [
+        [
+          10,
+          2,
+          0
+        ],
+        [
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ],
+      "discardedUsable": 1,
+      "predictions": "CCWCCCCCCCWCWWWWWWWWWXWWXWXXXXWXXXXX"
+    }
+  },
+  "split": {
+    "train": [
+      "spring",
+      "more",
+      "sushi",
+      "octo",
+      "glass"
+    ],
+    "validation": [
+      "sintel",
+      "koi",
+      "llama"
+    ],
+    "holdout": [
+      "gallery",
+      "bunny",
+      "steel",
+      "berry"
+    ]
+  },
+  "holdout": {
+    "base": {
+      "correct": 20,
+      "count": 80,
+      "discards": 0,
+      "sourceScore": 0.42
+    },
+    "first": {
+      "correct": 64,
+      "count": 80,
+      "discards": 0,
+      "sourceScore": 0.79703
+    },
+    "candidate": {
+      "correct": 65,
+      "count": 80,
+      "discards": 0,
+      "sourceScore": 0.82828
+    }
+  },
+  "adapterHash": "cad76cc4a53d1dd7a665dc56e8b2f61c54d12718f9881df35dd4fff6af01e1b1",
+  "passed": true
+}

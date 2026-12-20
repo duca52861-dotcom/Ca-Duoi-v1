@@ -1,0 +1,62 @@
+#!/bin/zsh
+set -euo pipefail
+cd "${0:A:h:h}"
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+mkdir -p build engine/bin
+if [[ ! -x build/CaDuoi || mac/CaDuoi.swift -nt build/CaDuoi || mac/Compare.swift -nt build/CaDuoi || mac/Playback.swift -nt build/CaDuoi || mac/CapCutHandoff.swift -nt build/CaDuoi ]]; then
+  cp mac/CaDuoi.swift "$PWD/build/main.swift"
+  swiftc -O -swift-version 5 -framework AppKit -framework WebKit -framework AVKit -framework AVFoundation -framework UniformTypeIdentifiers build/main.swift mac/Compare.swift mac/Playback.swift mac/CapCutHandoff.swift -o build/CaDuoi
+fi
+if [[ ! -f build/CaDuoi.icns || mac/Icon.swift -nt build/CaDuoi.icns ]]; then
+  swiftc -swift-version 5 mac/Icon.swift -o build/icon-maker
+  build/icon-maker build/AppIcon.iconset
+  iconutil --convert icns --output build/CaDuoi.icns build/AppIcon.iconset
+  cp build/AppIcon.iconset/icon_128x128.png ui/emblem.png
+fi
+if [[ ! -x engine/bin/scan-cards || engine/src/OCR.swift -nt engine/bin/scan-cards ]]; then
+  swiftc -O engine/src/OCR.swift -o engine/bin/scan-cards -framework Vision -framework ImageIO
+fi
+if [[ ! -x engine/bin/frame-center || engine/src/Center.swift -nt engine/bin/frame-center ]]; then
+  mkdir -p engine/bin
+  swiftc -O -swift-version 5 engine/src/Center.swift -o engine/bin/frame-center -framework Vision -framework ImageIO -framework CoreVideo
+fi
+node --check ui/app.js
+node --check ui/review.js
+node --check ui/lessons.js
+/usr/bin/plutil -lint mac/Info.plist
+out=$(mktemp -d "$PWD/build/staging.XXXXXXXX")
+bundle="$out/Cá Đuối v1.app"
+assets="$bundle/Contents/Resources"
+mkdir -p "$assets" "$bundle/Contents/MacOS"
+cp mac/Info.plist "$bundle/Contents/Info.plist"
+cp build/CaDuoi "$bundle/Contents/MacOS/"
+cp build/CaDuoi.icns "$assets/"
+/usr/bin/ditto ui "$assets/ui"
+/usr/bin/ditto engine "$assets/engine"
+cp support/Huong-dan.html "$assets/"
+cp LICENSE THIRD-PARTY.md "$assets/"
+[[ ! -f NOTICE.md ]] || cp NOTICE.md "$assets/"
+[[ ! -d licenses ]] || /usr/bin/ditto licenses "$assets/licenses"
+find "$assets" -name __pycache__ -type d -prune -exec rm -rf '{}' +
+find "$assets" -name '.DS_Store' -delete
+/usr/bin/codesign --force --sign - "$assets/engine/bin/scan-cards"
+/usr/bin/codesign --force --sign - "$assets/engine/bin/frame-center"
+/usr/bin/codesign --force --sign - "$bundle"
+/usr/bin/codesign --verify --strict --deep "$bundle"
+if [[ "${1:-}" == "--install" ]];then
+  mkdir -p "$HOME/Applications"
+  dest="$HOME/Applications/Cá Đuối v1.app"
+  if [[ -e "$dest" ]]; then
+    old_id=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$dest/Contents/Info.plist")
+    [[ "$old_id" == "vn.caduoi.shorts.local" ]] || { echo "Có ứng dụng khác trùng tên, giữ nguyên."; exit 2; }
+    mv "$dest" "$out/previous.app"
+  fi
+  if ! mv "$bundle" "$dest"; then
+    if [[ -e "$out/previous.app" ]];then mv "$out/previous.app" "$dest";fi
+    exit 3
+  fi
+  /usr/bin/codesign --verify --strict --deep "$dest"
+  echo "$dest"
+else
+  echo "$bundle"
+fi

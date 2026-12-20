@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>CaDuoi</string>
+<key>CFBundleIdentifier</key><string>vn.caduoi.shorts.local</string>
+<key>CFBundleName</key><string>Cá Đuối v1</string>
+<key>CFBundleDisplayName</key><string>Cá Đuối v1</string>
+<key>CFBundleVersion</key><string>100</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleIconFile</key><string>CaDuoi.icns</string>
+<key>CFBundleDevelopmentRegion</key><string>vi</string>
+<key>CFBundleLocalizations</key><array><string>vi</string><string>en</string></array>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.video</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>Cá Đuối v1 · Dựng video trên máy</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Đọc phim, ảnh hoặc phụ đề bạn chọn để dựng video trên máy.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Đọc tư liệu do bạn chọn và bộ chạy mô hình cục bộ có sẵn.</string>
+<key>NSDesktopFolderUsageDescription</key><string>Dùng đúng tư liệu bạn chọn để dựng trên Mac.</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>

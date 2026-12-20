@@ -1,0 +1,10 @@
+from core import *
+from resources import Budget,shared_machine,sample
+path=Path(__file__).parent.resolve()
+if len(sys.argv)!=3:raise SystemExit('input.json report.json')
+source=Path(sys.argv[1]).resolve(strict=True);destination=Path(sys.argv[2]).absolute()
+if destination.exists() or destination.is_symlink() or destination.suffix!='.json':raise SystemExit('Dùng tên tệp JSON mới cho báo cáo.')
+with shared_machine(path,timeout=360) as fd:
+    if sample()['available']<4:raise Problem('Chờ thêm bộ nhớ.')
+    p=sp.Popen(OFFLINE+[str(R/'.vlm/bin/python'),'-u','-B','-s',str(path/'transfer.py'),str(source),str(destination)],pass_fds=(fd,))
+    with Budget(path,p,'vlm2',700):sys.exit(p.wait())

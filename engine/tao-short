@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export SHORTS_RUNTIME="${SHORTS_RUNTIME:-$HOME/Library/Application Support/SubVox/Runtime}"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 TOKENIZERS_PARALLELISM=false PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+[[ -x "$SHORTS_RUNTIME/.venv/bin/python" ]] || { echo "Không tìm thấy Python của SubVox. Xem README.md."; exit 1; }
+# Network sockets are denied for this process tree. This mode never falls back to an online voice.
+exec /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)' "$SHORTS_RUNTIME/.venv/bin/python" -B -s -u src/shorts.py "$@"

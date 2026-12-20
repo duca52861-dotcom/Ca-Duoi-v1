@@ -1,0 +1,413 @@
+{
+  "experiment": "extra-video-test",
+  "sourceSeparation": "no source digest in the previous train, validation or test splits",
+  "labelsBy": "Codex, assigned on numbered images before reading test predictions",
+  "scores": {
+    "base": {
+      "correct": 60,
+      "count": 134,
+      "discards": 0,
+      "sourceScore": 0.46321
+    },
+    "field4": {
+      "correct": 76,
+      "count": 134,
+      "discards": 2,
+      "sourceScore": 0.52
+    }
+  },
+  "allWide": 71,
+  "allDetail": 60,
+  "metrics": {
+    "base": {
+      "meal": {
+        "count": 29,
+        "correct": 17,
+        "loss": 0.77969,
+        "matrix": [
+          [
+            17,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+      },
+      "fish": {
+        "count": 29,
+        "correct": 9,
+        "loss": 1.0817,
+        "matrix": [
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+      },
+      "taco": {
+        "count": 20,
+        "correct": 8,
+        "loss": 1.04508,
+        "matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCCCCCCCCCCCCCCCCCCC"
+      },
+      "noodle": {
+        "count": 16,
+        "correct": 8,
+        "loss": 0.92564,
+        "matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCCCCCCCCCCCCCCC"
+      },
+      "shark": {
+        "count": 18,
+        "correct": 10,
+        "loss": 1.00355,
+        "matrix": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCCCCCCCCCCCCCCCCC"
+      },
+      "dream": {
+        "count": 22,
+        "correct": 8,
+        "loss": 0.99212,
+        "matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCCCCCCCCCCCCCCCCCCCCC"
+      }
+    },
+    "field4": {
+      "meal": {
+        "count": 29,
+        "correct": 14,
+        "loss": 1.31475,
+        "matrix": [
+          [
+            2,
+            14,
+            1
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 1,
+        "predictions": "WWWWWWWWWWWCWWWWWWWWWCWWWWXWW"
+      },
+      "fish": {
+        "count": 29,
+        "correct": 22,
+        "loss": 0.59944,
+        "matrix": [
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            2,
+            18,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CCWWWCWWWWWWWWWWWCWWWCWWWWCWW"
+      },
+      "taco": {
+        "count": 20,
+        "correct": 12,
+        "loss": 1.69486,
+        "matrix": [
+          [
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "WWWWWWWWWWWWWWWWWWWW"
+      },
+      "noodle": {
+        "count": 16,
+        "correct": 7,
+        "loss": 1.78759,
+        "matrix": [
+          [
+            0,
+            8,
+            0
+          ],
+          [
+            1,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "WWWWWWWWWWCWWWWW"
+      },
+      "shark": {
+        "count": 18,
+        "correct": 5,
+        "loss": 1.69607,
+        "matrix": [
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ]
+        ],
+        "discardedUsable": 1,
+        "predictions": "WWWWWWWWCCWWWXWWWW"
+      },
+      "dream": {
+        "count": 22,
+        "correct": 16,
+        "loss": 0.62503,
+        "matrix": [
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            2,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "discardedUsable": 0,
+        "predictions": "CWWWCCCWCWWWWWWWWCWWWW"
+      }
+    }
+  },
+  "targets": {
+    "meal": {
+      "portrait": true,
+      "labels": "CWWWWCCCCCCCWCCCWWWCCCWWWCCWC",
+      "classes": {
+        "C": 17,
+        "W": 12,
+        "X": 0
+      },
+      "alwaysWide": 12,
+      "alwaysDetail": 17
+    },
+    "fish": {
+      "portrait": true,
+      "labels": "CCWWWWWWWCWWCWWWCCWWWWWWWCCCW",
+      "classes": {
+        "C": 9,
+        "W": 20,
+        "X": 0
+      },
+      "alwaysWide": 20,
+      "alwaysDetail": 9
+    },
+    "taco": {
+      "portrait": false,
+      "labels": "WWWWCCWWWWCCWCWCWWCC",
+      "classes": {
+        "C": 8,
+        "W": 12,
+        "X": 0
+      },
+      "alwaysWide": 12,
+      "alwaysDetail": 8
+    },
+    "noodle": {
+      "portrait": false,
+      "labels": "CCWWCWWCWCWWCCWC",
+      "classes": {
+        "C": 8,
+        "W": 8,
+        "X": 0
+      },
+      "alwaysWide": 8,
+      "alwaysDetail": 8
+    },
+    "shark": {
+      "portrait": false,
+      "labels": "XXCCWWWWWCCCCCCCCX",
+      "classes": {
+        "C": 10,
+        "W": 5,
+        "X": 3
+      },
+      "alwaysWide": 5,
+      "alwaysDetail": 10
+    },
+    "dream": {
+      "portrait": false,
+      "labels": "WWWWCCWWCWWWWCWWCCWCCW",
+      "classes": {
+        "C": 8,
+        "W": 14,
+        "X": 0
+      },
+      "alwaysWide": 14,
+      "alwaysDetail": 8
+    }
+  },
+  "adapterHash": "3f65906370714194f2a0f8561ed23c5946d7dfc474d3188e0823306503926f81",
+  "modelRevision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+  "forward": {
+    "meal": [
+      0.0,
+      0.0
+    ],
+    "fish": [
+      0.0,
+      0.0
+    ],
+    "taco": [
+      0.0,
+      0.0
+    ],
+    "noodle": [
+      0.0,
+      0.0
+    ],
+    "shark": [
+      0.0,
+      0.0
+    ],
+    "dream": [
+      0.0,
+      0.0
+    ]
+  },
+  "labelOrder": "CWX",
+  "peakMiB": 2651
+}

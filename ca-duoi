@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+runtime="${SHORTS_RUNTIME:-$HOME/Library/Application Support/SubVox/Runtime}"
+export SHORTS_RUNTIME="$runtime" PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+exec "$runtime/.venv/bin/python" -s -B -u "$PWD/engine/main.py"

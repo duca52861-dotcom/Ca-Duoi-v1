@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Produce local signed-app and source archives without bundling a user's projects."""
+import hashlib, os, subprocess as sp, tempfile, zipfile, stat, re, json, shutil, sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'release'
+APP='Cá Đuối v1.app'
+PREFIX='Ca-Duoi-v1'
+MAC='Ca-Duoi-v1-Mac.zip'
+SRC='Ca-Duoi-v1-Source.zip'
+def digest(path):
+    h=hashlib.sha256()
+    with path.open('rb') as f:
+        for chunk in iter(lambda:f.read(1<<20),b''):h.update(chunk)
+    return h.hexdigest()
+def run(cmd,cwd=ROOT,capture=False):
+    result=sp.run(cmd,cwd=cwd,check=True,text=True,stdout=sp.PIPE if capture else None)
+    if capture:return result.stdout.strip().splitlines()[-1]
+def check_app(app):
+    run(['/usr/bin/codesign','--verify','--strict','--deep',app])
+    assets=app/'Contents/Resources'
+    for file in ['engine/main.py','engine/bin/frame-center','engine/bin/scan-cards','engine/coach/edits.safetensors',
+                 'engine/coach/transfer.json','ui/app.js','ui/index.html','ui/review.js','ui/lessons.js','THIRD-PARTY.md','Huong-dan.html']:
+        if not (assets/file).is_file():raise ValueError(file)
+    for file in app.rglob('*'):
+        if file.is_symlink():raise ValueError('Unexpected link in app')
+        if file.is_file():
+            rel=file.relative_to(app)
+            if file.suffix.lower() in ('.log','.mp4','.mov','.webm','.wav','.jpg','.pyc','.sqlite','.jsonl','.pem','.key'):
+                raise ValueError('Unexpected file in app '+str(rel))
+            if file.suffix=='.safetensors' and file!=assets/'engine/coach/edits.safetensors':raise ValueError('Unexpected adapter')
+def files():
+    allowed={'ca-duoi','test-env','README.md','THIRD-PARTY.md','LICENSE','NOTICE.md','CAI-DAT.md','SU-DUNG.md',
+        'learning/initial-failed/result.json','learning/BAO-CAO.md',
+        'learning/prose/run','learning/prose/tune.py','learning/prose/talk/result.json',
+        'learning/prose/talk/curve.json','learning/prose/talk/unseen-base.json','learning/prose/talk/unseen-tuned.json',
+        'learning/prose/talk/examples-tuned.json','learning/experiment/edits.safetensors','learning/field/candidate.safetensors',
+        'support/release','support/build-app','support/get-checker','support/get-whisper','support/get-qwen9','support/voices.py','support/Huong-dan.html'}
+    for pattern in ('setup/*.py','setup/env/*.txt','setup/metadata/*.json','setup/scripts/*.py',
+                    'setup/native/*.swift','setup/sources.json','licenses/*.txt',
+                    'learning/field4*/*.json','learning/field4*/candidate.safetensors','learning/*.py','learning/run*','learning/prose/*.txt','learning/field/*.json','learning/experiment/*.json',
+                    'learning/references/*.json','learning/data/**/*.tsv','learning/data/**/*.json',
+                    'samples/*.txt','samples/*.json','samples/*.srt','tests/*.py','tests/transport/*.swift','tests/handoff/*.swift','tests/handoff/*.js',
+                    'mac/*.swift','mac/Info.plist','ui/*.css','ui/*.html','ui/*.js','ui/ocean.svg','ui/emblem.png','ui/voices/[0-7].m4a',
+                    'engine/**/*.py','engine/tao-short','engine/src/*.swift','engine/fonts/*.ttf','engine/fonts/OFL.txt',
+                    'engine/licenses/*.txt','engine/coach/*.json','engine/coach/edits.safetensors','engine/coach/examples.txt',
+                    'engine/coach/silero_vad.onnx','engine/vendor/offensive-vi.txt',
+                    'engine/vendor/recapexport/references/jianying/*'):
+        for path in ROOT.glob(pattern):
+            if path.is_file() and not any(v.startswith('.') or v=='__pycache__' for v in path.relative_to(ROOT).parts):
+                allowed.add(path.relative_to(ROOT).as_posix())
+    for rel in sorted(allowed):
+        p=ROOT/rel
+        if p.resolve()!=p or not p.is_file() or p.stat().st_size>5*1024*1024:raise ValueError('Unexpected source file '+rel)
+        if p.suffix not in ('.m4a','.ttf','.png','.safetensors','.onnx'):
+            s=p.read_text(encoding='utf8')
+            for bad in (str(Path.home())+'/', '/var/'+'folders/', '/private/'+'tmp/', '-----BEGIN '+'PRIVATE KEY-----'):
+                if bad in s:raise ValueError('Machine data in '+rel)
+            if re.search(r'(?i)(?:access[_-]?token|client_secret|api_key|refresh_token)\s*[:=]\s*["\x27][A-Za-z0-9._~-]{22,}',s):
+                raise ValueError('Credential in '+rel)
+        yield p
+def archive_source(dest):
+    with zipfile.ZipFile(dest,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=8) as z:
+        for p in files():
+            name=PREFIX+'/'+p.relative_to(ROOT).as_posix()
+            ent=zipfile.ZipInfo(name,date_time=(2026,12,20,0,0,0))
+            ent.create_system=3
+            ent.external_attr=(stat.S_IFREG|(0o755 if (p.stat().st_mode & 0o111) else 0o644))<<16
+            ent.compress_type=zipfile.ZIP_DEFLATED
+            z.writestr(ent,p.read_bytes())
+    with zipfile.ZipFile(dest) as z:
+        if z.testzip():raise ValueError('Source ZIP failed CRC check')
+        print(len(z.namelist()),'source files')
+def verify_docs(src):
+    for f in [src/'README.md',src/'learning/BAO-CAO.md',src/'THIRD-PARTY.md']:
+        for link in re.findall(r'\[[^]]*\]\(([^)]+)\)',f.read_text()):
+            if link.startswith(('https://','http://','#')):continue
+            from urllib.parse import unquote
+            link=unquote(link)
+            if not (f.parent/link.split('#')[0]).exists():raise ValueError('Broken link '+link)
+def release():
+    if OUT.is_symlink():raise ValueError('Release directory may not be a link')
+    OUT.mkdir(exist_ok=True)
+    os.umask(0o022)
+    app=Path(run(['./support/build-app'],capture=True))
+    check_app(app)
+    with tempfile.TemporaryDirectory(prefix='check-',dir=OUT) as temp:
+        work=Path(temp)
+        run(['/usr/bin/ditto','-c','-k','--keepParent','--norsrc',app,work/MAC])
+        archive_source(work/SRC)
+        for z in (MAC,SRC):
+            run(['/usr/bin/ditto','-x','-k',work/z,work/'extracted'])
+        unpacked=work/'extracted'/APP;src=work/'extracted'/PREFIX
+        check_app(unpacked);verify_docs(src)
+        for p in files():
+            copy=src/p.relative_to(ROOT)
+            if digest(p)!=digest(copy) or bool(p.stat().st_mode&0o111)!=bool(copy.stat().st_mode&0o111):raise ValueError(str(copy))
+        if (src/'engine/bin').exists():raise ValueError('Expected a clean source tree')
+        for part in ['ui','engine']:
+            folder=unpacked/'Contents/Resources'/part
+            for p in folder.rglob('*'):
+                if not p.is_file() or 'bin' in p.relative_to(folder).parts:continue
+                if digest(p)!=digest(src/part/p.relative_to(folder)):raise ValueError('App/source mismatch '+p.name)
+        check_app(Path(run(['./support/build-app'],cwd=src,capture=True)))
+        run(['./test-env','-m','unittest','discover','-s','tests'],cwd=src)
+        run(['node','tests/handoff/flow.js'],cwd=src)
+        run(['swiftc','-swift-version','5','mac/CapCutHandoff.swift','tests/handoff/main.swift','-o','build/handoff-test'],cwd=src)
+        run(['./build/handoff-test'],cwd=src)
+        checks=''.join(digest(work/z)+'  '+z+'\n' for z in (MAC,SRC))
+        (work/'SHA256SUMS.txt').write_text(checks)
+        for name in (MAC,SRC,'SHA256SUMS.txt'):
+            target=OUT/name
+            if target.is_symlink():raise ValueError('Release target may not be a link')
+            (work/name).replace(target)
+        print(checks,end='')
+    run(['/usr/bin/shasum','-a','256','-c','SHA256SUMS.txt'],cwd=OUT)
+if __name__=='__main__':release()

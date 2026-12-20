@@ -1,0 +1,139 @@
+{
+  "label": "bigfin",
+  "source": [
+    {
+      "sha256": "101cc05213ed232d8ece4b8f4f793b0fa8c56381080d2276a0ddc811f6cb1065",
+      "url": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+      "license": "Public domain · NOAA",
+      "author": "NOAA Ocean Exploration, Windows to the Deep 2021"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 1.508,
+      "asset": 0,
+      "seen": "The deep sea floor features a rugged, rocky terrain with a prominent ridge, illuminated by artificial light, revealing its textured surface and scattered debris.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 3.92,
+      "asset": 0,
+      "seen": "A blue rectangular banner with white text reading \"BIGFIN SQUID\" is centered over a rocky underwater scene.",
+      "target": "X"
+    },
+    {
+      "id": 3,
+      "at": 6.936,
+      "asset": 0,
+      "seen": "A dark underwater scene features a rugged, rocky seabed with scattered debris and faint light reflecting off the uneven surface.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 9.348,
+      "asset": 0,
+      "seen": "A faint, elongated object hovers above a rugged, illuminated underwater landscape.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 11.761,
+      "asset": 0,
+      "seen": "In the deep sea, a translucent jellyfish drifts near the rocky seabed, its delicate tentacles trailing in the dim blue light.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 26.235,
+      "asset": 0,
+      "seen": "A translucent jellyfish with delicate tentacles floats in deep blue water, its body glowing faintly against the dark backdrop.",
+      "target": "X"
+    },
+    {
+      "id": 7,
+      "at": 33.473,
+      "asset": 0,
+      "seen": "A translucent, star-shaped deep-sea creature with long, thin appendages floats against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 39.504,
+      "asset": 0,
+      "seen": "A translucent, pale blue jellyfish with long, flowing tentacles floats against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 44.329,
+      "asset": 0,
+      "seen": "A translucent, pale blue jellyfish with long, thin tentacles floats against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 10,
+      "at": 47.948,
+      "asset": 0,
+      "seen": "A translucent, pale blue squid with long, flowing tentacles is suspended in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 11,
+      "at": 53.376,
+      "asset": 0,
+      "seen": "A translucent jellyfish with delicate, trailing tentacles floats against a deep blue backdrop.",
+      "target": "C"
+    },
+    {
+      "id": 12,
+      "at": 67.85,
+      "asset": 0,
+      "seen": "A pale, elongated marine creature with trailing appendages is suspended against a deep blue, starry backdrop.",
+      "target": "W"
+    },
+    {
+      "id": 13,
+      "at": 70.263,
+      "asset": 0,
+      "seen": "A pale, translucent jellyfish with long, flowing tentacles drifts against a deep blue, starry backdrop.",
+      "target": "W"
+    },
+    {
+      "id": 14,
+      "at": 72.675,
+      "asset": 0,
+      "seen": "A pale, translucent jellyfish with long, flowing tentacles drifts against a starry, deep blue backdrop.",
+      "target": "W"
+    },
+    {
+      "id": 15,
+      "at": 75.088,
+      "asset": 0,
+      "seen": "A translucent, orange-brown jellyfish with flowing white tentacles drifts against a deep blue background.",
+      "target": "W"
+    },
+    {
+      "id": 16,
+      "at": 84.134,
+      "asset": 0,
+      "seen": "The deep blue expanse is illuminated by two bright spotlights, casting a serene glow over the water's surface.",
+      "target": "X"
+    },
+    {
+      "id": 17,
+      "at": 88.356,
+      "asset": 0,
+      "seen": "The text \"Windows to the Deep 2021\" is centered at the top in white, with \"November 9, 2021\" below it. The NOAA logo and \"OCEAN EXPLORATION\" text are prominently displayed in the center, with a yellow banner reading \"20 YEARS • 2001-2021\" beneath. Credits at the bottom read \"Produced By:",
+      "target": "X"
+    },
+    {
+      "id": 18,
+      "at": 92.578,
+      "asset": 0,
+      "seen": "The text \"Windows to the Deep 2021\" is centered at the top in white, with \"November 9, 2021\" below it. The NOAA logo and \"OCEAN EXPLORATION\" text are prominently displayed in the center, with a yellow banner reading \"20 YEARS • 2001-2021\" beneath. Credits at the bottom read \"Produced By:",
+      "target": "X"
+    }
+  ]
+}

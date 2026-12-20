@@ -1,0 +1,121 @@
+{
+  "split": {
+    "train": [
+      "spring",
+      "more",
+      "sushi",
+      "octo",
+      "glass"
+    ],
+    "validation": [
+      "sintel",
+      "koi",
+      "llama"
+    ],
+    "holdout": [
+      "gallery",
+      "bunny",
+      "steel",
+      "berry"
+    ]
+  },
+  "validation": {
+    "synthetic-valid": [
+      18,
+      18
+    ],
+    "sintel": [
+      18,
+      25
+    ],
+    "koi": [
+      11,
+      16
+    ],
+    "llama": [
+      16,
+      20
+    ]
+  },
+  "original": {
+    "synthetic-valid": [
+      7,
+      18
+    ],
+    "sintel": [
+      9,
+      25
+    ],
+    "koi": [
+      5,
+      16
+    ],
+    "llama": [
+      5,
+      20
+    ],
+    "combined": [
+      104,
+      212
+    ]
+  },
+  "baseValidation": {
+    "correct": 19,
+    "count": 61,
+    "discards": 0,
+    "sourceScore": 0.38145
+  },
+  "candidateValidation": {
+    "correct": 45,
+    "count": 61,
+    "discards": 0,
+    "sourceScore": 0.65815
+  },
+  "seed": 905,
+  "examples": 212,
+  "distribution": [
+    99,
+    74,
+    39
+  ],
+  "bestEpoch": 18,
+  "epochs": 65,
+  "rank": 8,
+  "adapterHash": "3f65906370714194f2a0f8561ed23c5946d7dfc474d3188e0823306503926f81",
+  "modelRevision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+  "dataHash": {
+    "spring": "ee4d84163655f56bb4ab3dbfe4b9735ea1b28bafe5221b9e0890d2e864f0e1db",
+    "more": "9bfe6b29208c86f22b83067bba14fa08f6fd348bf829f8fe3a65cc10514caacd",
+    "sushi": "a2d9f06b8818b46b4052673527e3f03e6f7c1c04f8dc572bbe591af82cf01930",
+    "octo": "ef96c8c914fd33709a05a3a87ea88c22be549b2a8fcd97f73018e277dc6ac1fb",
+    "glass": "28c431b6040852d933cfdd788d5f4e5c9c2e602b47f8f94b87aed85ee70cce78",
+    "sintel": "5615c45cd1b0d3f651da85cc7de24248a702421cad0fc737990bf5dfcba056a9",
+    "koi": "aac9c457310767cac906f2195480a1948c482a2bdfcef1605b9df1aa7e64c80b",
+    "llama": "b6acc19d9960d088a048b92cbc15d9939bcf26501793372481d9a113757e2da3"
+  },
+  "elapsed": 118.09,
+  "peakMiB": 2705,
+  "forward": {
+    "synthetic-valid": [
+      0.0,
+      0.0
+    ],
+    "sintel": [
+      0.0,
+      0.0
+    ],
+    "koi": [
+      0.0,
+      0.0
+    ],
+    "llama": [
+      0.125,
+      0.0
+    ],
+    "combined": [
+      0.0,
+      0.0
+    ]
+  },
+  "installed": false
+}

@@ -1,0 +1,154 @@
+{
+  "split": {
+    "train": [
+      "spring",
+      "more",
+      "sushi",
+      "octo",
+      "glass",
+      "cast",
+      "wonton",
+      "bee",
+      "bison",
+      "jelly",
+      "bigfin",
+      "comic"
+    ],
+    "validation": [
+      "sintel",
+      "koi",
+      "llama",
+      "heron"
+    ],
+    "holdout": [
+      "gallery",
+      "bunny",
+      "steel",
+      "berry"
+    ]
+  },
+  "validation": {
+    "synthetic-valid": [
+      18,
+      18
+    ],
+    "sintel": [
+      18,
+      25
+    ],
+    "koi": [
+      7,
+      16
+    ],
+    "llama": [
+      16,
+      20
+    ],
+    "heron": [
+      11,
+      16
+    ]
+  },
+  "original": {
+    "synthetic-valid": [
+      7,
+      18
+    ],
+    "sintel": [
+      9,
+      25
+    ],
+    "koi": [
+      5,
+      16
+    ],
+    "llama": [
+      5,
+      20
+    ],
+    "heron": [
+      10,
+      16
+    ],
+    "combined": [
+      175,
+      360
+    ]
+  },
+  "baseValidation": {
+    "correct": 29,
+    "count": 77,
+    "discards": 0,
+    "sourceScore": 0.42546
+  },
+  "candidateValidation": {
+    "correct": 52,
+    "count": 77,
+    "discards": 0,
+    "sourceScore": 0.65995
+  },
+  "scenarioHashes": {
+    "train": "9eeeef1181a8f05dc9b45a010dafdfa72e14d5ac7856169ba93ac639b1660c4b",
+    "valid": "05bd788bd5a6521361116e31d8bb276c8c87e31b61c1ca1818bcb89233e34c49",
+    "practical": "259dd26bfe98d8cc498d2b0ac9a5bf306b875e878517058cbae3e821a07e9993"
+  },
+  "seed": 905,
+  "examples": 360,
+  "distribution": [
+    167,
+    143,
+    50
+  ],
+  "bestEpoch": 41,
+  "epochs": 65,
+  "rank": 8,
+  "adapterHash": "76a34f6390325f26dce4a19bf75ff5efda0d3023b2b34131d5360f0e152b8440",
+  "modelRevision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+  "dataHash": {
+    "spring": "ee4d84163655f56bb4ab3dbfe4b9735ea1b28bafe5221b9e0890d2e864f0e1db",
+    "more": "9bfe6b29208c86f22b83067bba14fa08f6fd348bf829f8fe3a65cc10514caacd",
+    "sushi": "a2d9f06b8818b46b4052673527e3f03e6f7c1c04f8dc572bbe591af82cf01930",
+    "octo": "ef96c8c914fd33709a05a3a87ea88c22be549b2a8fcd97f73018e277dc6ac1fb",
+    "glass": "28c431b6040852d933cfdd788d5f4e5c9c2e602b47f8f94b87aed85ee70cce78",
+    "cast": "3ba4acb1108935c0129ba44614112f30e314ca7d24a018342802ccd8b818c964",
+    "wonton": "e5eade4a1e17f29fe69338a93f72059062e13226c0446125aaba06369cb3d794",
+    "bee": "7bd508977dcfca432456128ec2066e170ee3020bc250b94377a6dbd52452fde1",
+    "bison": "bd5179dfca0a011c2b650ad564d8915a543d5ceb0ae3953b472a8bc80b24453e",
+    "jelly": "cf11e718a607a5d0cccc99a131be2bea45e9a1581f155d7ad034f90c6e4e9b02",
+    "bigfin": "f5a733f7440c93c16313d8b91c6c4e099335d2545cb86f5f0ff635d5b34a9e3c",
+    "comic": "de48e1af839e31ea11843debe571cd7790f36c280b8bf0c91313b49a7b1d9d45",
+    "sintel": "5615c45cd1b0d3f651da85cc7de24248a702421cad0fc737990bf5dfcba056a9",
+    "koi": "aac9c457310767cac906f2195480a1948c482a2bdfcef1605b9df1aa7e64c80b",
+    "llama": "b6acc19d9960d088a048b92cbc15d9939bcf26501793372481d9a113757e2da3",
+    "heron": "24bf5137a4b436bfd69f2fb69fa8d9755fe3d9dd29ebeb801079fdb1ef587538"
+  },
+  "elapsed": 183.72,
+  "peakMiB": 2850,
+  "forward": {
+    "synthetic-valid": [
+      0.0,
+      0.0
+    ],
+    "sintel": [
+      0.0,
+      0.0
+    ],
+    "koi": [
+      0.0,
+      0.0
+    ],
+    "llama": [
+      0.125,
+      0.0
+    ],
+    "heron": [
+      0.0,
+      0.0
+    ],
+    "combined": [
+      0.0,
+      0.0
+    ]
+  },
+  "installed": false
+}

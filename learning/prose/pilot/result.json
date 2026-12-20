@@ -1,0 +1,27 @@
+{
+  "enabled": false,
+  "base": "mlx-community/Qwen3.5-4B-4bit",
+  "task": "Vietnamese short editorial response to a social post",
+  "modelRevision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+  "train": 20,
+  "valid": 5,
+  "seed": 143,
+  "parameters": 958464,
+  "learningRate": 0.00013,
+  "bestEpoch": 2,
+  "baseLoss": 3.16964,
+  "bestLoss": 3.01497,
+  "seconds": 48.36,
+  "peakMiB": 2897,
+  "forwardErrors": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dataHash": {
+    "train": "07bcfdab73cc02e21aca445e0b6e096050ed101fdb17f34c72b88d7dccaf0e11",
+    "valid": "ef9fd03283be07408056be4a6c9a2950ad2e665ecbd02e15cc14e7667181cf78"
+  },
+  "sha256": "64558d7f7c48487329d1dc9b7376c97dc6f5bb3f7fd51492ed274e9d6a80d70b"
+}

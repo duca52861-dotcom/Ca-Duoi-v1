@@ -1,0 +1,160 @@
+{
+  "label": "jelly",
+  "source": [
+    {
+      "sha256": "887faa99166233bf08c2afc54f36dbbed155190dffc9becc70939d36954f5fee",
+      "url": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive07-bigjelly/",
+      "license": "Public domain · NOAA",
+      "author": "NOAA Ocean Exploration, 2023 Shakedown + EXPRESS West Coast Exploration"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 1.332,
+      "asset": 0,
+      "seen": "A deep-sea jellyfish with a reddish-brown body and translucent tentacles rests on the ocean floor.",
+      "target": "X"
+    },
+    {
+      "id": 2,
+      "at": 3.616,
+      "asset": 0,
+      "seen": "A translucent jellyfish with a reddish-brown body and white tentacles floats in the deep sea.",
+      "target": "X"
+    },
+    {
+      "id": 3,
+      "at": 7.041,
+      "asset": 0,
+      "seen": "A reddish-brown cuttlefish with a textured, elongated body and prominent tentacles is positioned centrally against a sandy ocean floor.",
+      "target": "C"
+    },
+    {
+      "id": 4,
+      "at": 8.944,
+      "asset": 0,
+      "seen": "A reddish-brown cuttlefish with a textured, elongated body and translucent tentacles is suspended in the deep sea, its shadow cast on the sandy bottom.",
+      "target": "C"
+    },
+    {
+      "id": 5,
+      "at": 10.847,
+      "asset": 0,
+      "seen": "A reddish-brown cuttlefish with a textured, elongated body and flowing tentacles is suspended in the deep sea, its arms slightly curled.",
+      "target": "C"
+    },
+    {
+      "id": 6,
+      "at": 13.131,
+      "asset": 0,
+      "seen": "A reddish-brown cuttlefish with a textured mantle and translucent fins hovers in the deep sea, its body angled slightly upward.",
+      "target": "C"
+    },
+    {
+      "id": 7,
+      "at": 15.414,
+      "asset": 0,
+      "seen": "A reddish-brown, translucent, and elongated marine creature with visible internal structures hovers above a sandy ocean floor.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 21.884,
+      "asset": 0,
+      "seen": "A reddish-brown, translucent, and bulbous creature with visible internal structures hovers in the deep sea.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 23.407,
+      "asset": 0,
+      "seen": "A reddish-brown cuttlefish with a textured mantle and extended tentacles hovers above a sandy ocean floor.",
+      "target": "C"
+    },
+    {
+      "id": 10,
+      "at": 27.213,
+      "asset": 0,
+      "seen": "A translucent, gelatinous organism with a bulbous body and a prominent, rounded appendage is visible against a dark, textured background.",
+      "target": "C"
+    },
+    {
+      "id": 11,
+      "at": 28.735,
+      "asset": 0,
+      "seen": "A translucent, gelatinous organism with a bulbous body and tentacle-like appendages is captured in a close-up underwater shot.",
+      "target": "C"
+    },
+    {
+      "id": 12,
+      "at": 32.16,
+      "asset": 0,
+      "seen": "A dark, segmented creature with translucent appendages is positioned against a textured, reddish-brown surface in a deep-sea environment.",
+      "target": "C"
+    },
+    {
+      "id": 13,
+      "at": 35.205,
+      "asset": 0,
+      "seen": "A close-up view of a deep-sea creature with translucent, bulbous appendages and a textured, reddish-brown body.",
+      "target": "C"
+    },
+    {
+      "id": 14,
+      "at": 36.727,
+      "asset": 0,
+      "seen": "A dark, tentacled creature with translucent appendages and a bulbous head is captured in a still frame from a deep sea expedition.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 40.153,
+      "asset": 0,
+      "seen": "A dark, translucent squid with a prominent, bulbous head and elongated tentacles is captured in a still frame, its body slightly curled and adorned with small, greenish organisms.",
+      "target": "C"
+    },
+    {
+      "id": 16,
+      "at": 42.817,
+      "asset": 0,
+      "seen": "A dark, translucent creature with flowing tentacles and a prominent, bulbous head is captured in a still frame from a deep sea expedition.",
+      "target": "C"
+    },
+    {
+      "id": 17,
+      "at": 46.242,
+      "asset": 0,
+      "seen": "A close-up view of a deep-sea creature with translucent, bulbous appendages and a prominent, reflective eye.",
+      "target": "C"
+    },
+    {
+      "id": 18,
+      "at": 47.765,
+      "asset": 0,
+      "seen": "A deep-sea creature with translucent, tentacle-like appendages and a textured body is captured in a still frame.",
+      "target": "C"
+    },
+    {
+      "id": 19,
+      "at": 51.19,
+      "asset": 0,
+      "seen": "A dark, translucent sea creature with flowing tentacles and a segmented body is suspended in murky green water, its appendages slightly curled.",
+      "target": "W"
+    },
+    {
+      "id": 20,
+      "at": 52.712,
+      "asset": 0,
+      "seen": "A dark, translucent sea creature with a spiral shell and flowing tentacles is suspended in murky green water.",
+      "target": "W"
+    },
+    {
+      "id": 21,
+      "at": 56.138,
+      "asset": 0,
+      "seen": "A dark, textured creature with prominent tentacles is captured in a still frame from a deep sea expedition.",
+      "target": "X"
+    }
+  ]
+}

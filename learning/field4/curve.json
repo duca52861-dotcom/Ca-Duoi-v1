@@ -1,0 +1,1432 @@
+[
+  {
+    "epoch": 1,
+    "score": 0.59617,
+    "details": {
+      "synthetic-valid": [
+        12,
+        18
+      ],
+      "sintel": [
+        14,
+        25
+      ],
+      "koi": [
+        11,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 2,
+    "score": -0.14118,
+    "details": {
+      "synthetic-valid": [
+        11,
+        18
+      ],
+      "sintel": [
+        10,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        6,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 3,
+    "score": 0.59487,
+    "details": {
+      "synthetic-valid": [
+        16,
+        18
+      ],
+      "sintel": [
+        15,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        13,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 4,
+    "score": 0.68668,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 5,
+    "score": 0.66744,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 6,
+    "score": 0.66456,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        19,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 7,
+    "score": 0.71687,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        11,
+        16
+      ],
+      "llama": [
+        16,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 8,
+    "score": 0.65678,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 9,
+    "score": 0.67056,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 10,
+    "score": 0.59586,
+    "details": {
+      "synthetic-valid": [
+        16,
+        18
+      ],
+      "sintel": [
+        16,
+        25
+      ],
+      "koi": [
+        3,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 11,
+    "score": 0.65611,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 12,
+    "score": 0.64742,
+    "details": {
+      "synthetic-valid": [
+        16,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 13,
+    "score": 0.69284,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 14,
+    "score": 0.66547,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 15,
+    "score": 0.6625,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 16,
+    "score": 0.65959,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        15,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 17,
+    "score": 0.70689,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        16,
+        25
+      ],
+      "koi": [
+        11,
+        16
+      ],
+      "llama": [
+        16,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 18,
+    "score": 0.73336,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        11,
+        16
+      ],
+      "llama": [
+        16,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 19,
+    "score": 0.68668,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 20,
+    "score": 0.7067,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 21,
+    "score": 0.66414,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 22,
+    "score": 0.6625,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 23,
+    "score": 0.68746,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        9,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 24,
+    "score": 0.64449,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        13,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 25,
+    "score": 0.67899,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 26,
+    "score": 0.65065,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        4,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 27,
+    "score": 0.65959,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        15,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 28,
+    "score": 0.65065,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        4,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 29,
+    "score": 0.6687,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 30,
+    "score": 0.713,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        10,
+        16
+      ],
+      "llama": [
+        16,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 31,
+    "score": 0.71197,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        10,
+        16
+      ],
+      "llama": [
+        16,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 32,
+    "score": 0.67769,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 33,
+    "score": 0.61659,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        14,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        12,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 34,
+    "score": 0.64737,
+    "details": {
+      "synthetic-valid": [
+        16,
+        18
+      ],
+      "sintel": [
+        15,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 35,
+    "score": 0.66833,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 36,
+    "score": 0.68519,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 37,
+    "score": 0.67769,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 38,
+    "score": 0.67982,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 39,
+    "score": 0.65892,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        16,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 40,
+    "score": 0.65831,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        4,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 41,
+    "score": 0.65959,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        15,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 42,
+    "score": 0.67894,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        16,
+        25
+      ],
+      "koi": [
+        5,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 43,
+    "score": 0.6403,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        16,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 44,
+    "score": 0.67899,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 45,
+    "score": 0.69022,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 46,
+    "score": 0.69805,
+    "details": {
+      "synthetic-valid": [
+        17,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        10,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 47,
+    "score": 0.69022,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 48,
+    "score": 0.67636,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 49,
+    "score": 0.6625,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 50,
+    "score": 0.6625,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 51,
+    "score": 0.69284,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 52,
+    "score": 0.67769,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 53,
+    "score": 0.66833,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 54,
+    "score": 0.70537,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 55,
+    "score": 0.66833,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 56,
+    "score": 0.68902,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 57,
+    "score": 0.6612,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 58,
+    "score": 0.69668,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 59,
+    "score": 0.69022,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 60,
+    "score": 0.69022,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 61,
+    "score": 0.65878,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        7,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 62,
+    "score": 0.65184,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 63,
+    "score": 0.69022,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 64,
+    "score": 0.7067,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        18,
+        25
+      ],
+      "koi": [
+        8,
+        16
+      ],
+      "llama": [
+        15,
+        20
+      ]
+    }
+  },
+  {
+    "epoch": 65,
+    "score": 0.65184,
+    "details": {
+      "synthetic-valid": [
+        18,
+        18
+      ],
+      "sintel": [
+        17,
+        25
+      ],
+      "koi": [
+        6,
+        16
+      ],
+      "llama": [
+        14,
+        20
+      ]
+    }
+  }
+]

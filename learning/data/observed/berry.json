@@ -1,0 +1,69 @@
+{
+  "label": "berry",
+  "source": [
+    {
+      "sha256": "b4700fd4b769fc707be9163fd82adfaaea73a875aab2fb403dca782f2dd722ec",
+      "url": "https://archive.org/details/4kfreesotckfootagemariojrmatosstrawberry",
+      "license": "CC BY 4.0",
+      "author": "Mário J.R. Matos"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 6.63,
+      "asset": 0,
+      "seen": "A red strawberry descends into dark water, creating ripples and bubbles as it floats beneath the surface.",
+      "target": "C"
+    },
+    {
+      "id": 2,
+      "at": 7.99,
+      "asset": 0,
+      "seen": "A single red strawberry with green leaves floats on dark water, its surface dotted with small seeds, captured in slow motion.",
+      "target": "C"
+    },
+    {
+      "id": 3,
+      "at": 9.35,
+      "asset": 0,
+      "seen": "A red strawberry floats on water, its green stem visible, with droplets on the surface.",
+      "target": "C"
+    },
+    {
+      "id": 4,
+      "at": 15.81,
+      "asset": 0,
+      "seen": "A dark, glossy surface captures a strawberry as it descends, splashing into water below, with bubbles rising and reflecting light.",
+      "target": "C"
+    },
+    {
+      "id": 5,
+      "at": 18.19,
+      "asset": 0,
+      "seen": "A red strawberry descends into dark water, creating ripples and bubbles as it floats beneath the surface.",
+      "target": "C"
+    },
+    {
+      "id": 6,
+      "at": 21.93,
+      "asset": 0,
+      "seen": "A red strawberry floats in water, its glossy surface reflecting light, with a dark background enhancing its vibrant color.",
+      "target": "C"
+    },
+    {
+      "id": 7,
+      "at": 24.99,
+      "asset": 0,
+      "seen": "A red strawberry floats on dark water, its glossy surface reflecting light, with a green stem extending upward.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 36.89,
+      "asset": 0,
+      "seen": "A red strawberry with green calyx floats in water, its surface glistening under light.",
+      "target": "C"
+    }
+  ]
+}

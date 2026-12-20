@@ -1,0 +1,132 @@
+{
+  "label": "glass",
+  "source": [
+    {
+      "sha256": "6ce5721e1a93bb27088f82fe848318407f7fa20ef018b85d52a47bf78fc75c7f",
+      "url": "https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-glass-squid/",
+      "license": "Public domain · NOAA",
+      "author": "NOAA Ocean Exploration, Seascape Alaska"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 1.1,
+      "asset": 0,
+      "seen": "A translucent glass squid with a pointed head and elongated body is suspended in the deep blue water, illuminated by faint light.",
+      "target": "X"
+    },
+    {
+      "id": 2,
+      "at": 9.02,
+      "asset": 0,
+      "seen": "A translucent, elongated marine creature with a pointed head and trailing appendages floats in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 3,
+      "at": 14.74,
+      "asset": 0,
+      "seen": "A translucent, elongated deep-sea creature with a prominent eye and a small, orange appendage is suspended in the dark blue water.",
+      "target": "C"
+    },
+    {
+      "id": 4,
+      "at": 16.94,
+      "asset": 0,
+      "seen": "A translucent squid with a prominent eye and a small orange marking on its body is suspended in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 5,
+      "at": 20.46,
+      "asset": 0,
+      "seen": "A translucent squid with a prominent eye and a pointed head floats in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 6,
+      "at": 22.66,
+      "asset": 0,
+      "seen": "A translucent squid with a prominent orange-tipped tentacle is suspended in deep blue water, its large eyes reflecting light.",
+      "target": "C"
+    },
+    {
+      "id": 7,
+      "at": 24.421,
+      "asset": 0,
+      "seen": "A translucent squid with prominent eyes and a pointed beak is suspended in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 27.501,
+      "asset": 0,
+      "seen": "A translucent squid with large eyes and a pointed head is suspended in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 32.341,
+      "asset": 0,
+      "seen": "A translucent squid with prominent eyes and a pointed beak floats in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 10,
+      "at": 34.101,
+      "asset": 0,
+      "seen": "A translucent squid with prominent eyes and a pointed beak is centered against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 11,
+      "at": 42.021,
+      "asset": 0,
+      "seen": "A translucent squid with large eyes and a pointed beak is centered against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 12,
+      "at": 48.621,
+      "asset": 0,
+      "seen": "A translucent squid with large eyes and a pointed beak is centered against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 13,
+      "at": 51.701,
+      "asset": 0,
+      "seen": "A translucent squid with prominent eyes and a pointed beak is centered against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 14,
+      "at": 55.661,
+      "asset": 0,
+      "seen": "A deep-sea squid with translucent blue skin and prominent eyes is captured in a still frame against a dark blue background.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 59.621,
+      "asset": 0,
+      "seen": "A translucent squid with prominent eyes and a glowing orange spot on its body is captured against a deep blue background.",
+      "target": "C"
+    },
+    {
+      "id": 16,
+      "at": 63.141,
+      "asset": 0,
+      "seen": "A translucent, elongated marine creature with a pointed tail and two prominent eye spots is suspended in deep blue water.",
+      "target": "C"
+    },
+    {
+      "id": 17,
+      "at": 66.221,
+      "asset": 0,
+      "seen": "A deep sea creature, glowing with a faint blue hue, hovers in the dark ocean, its translucent body revealing internal structures.",
+      "target": "X"
+    }
+  ]
+}

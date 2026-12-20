@@ -1,0 +1,181 @@
+{
+  "label": "gallery",
+  "source": [
+    {
+      "sha256": "c3c75677c9346576c540c777d160b6f5cb37dbf9290dba843d3c41382fdc3146",
+      "url": "https://video.blender.org/videos/watch/64222c8a-c4c7-4b3b-9850-7fb2078edcf6",
+      "license": "CC BY",
+      "author": "Blender Foundation · Blender Studio"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 7.875,
+      "asset": 0,
+      "seen": "A woman in a yellow dress holds a glass of red wine, looking at silhouettes in a room with framed pictures.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 19.215,
+      "asset": 0,
+      "seen": "A woman in a yellow dress holds a glass of red wine, while a man in a black suit stands beside her, also holding a glass of red wine.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 24.255,
+      "asset": 0,
+      "seen": "A woman in a yellow dress holds a glass of red wine, while a man in a black suit stands beside her, also holding a glass.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 34.335,
+      "asset": 0,
+      "seen": "A figure in a yellow outfit is thrown backward, while another figure in a black suit holds a glass of red wine.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 38.745,
+      "asset": 0,
+      "seen": "A woman in a yellow dress stands with her hands clasped, while a man in a black suit holds a glass, both looking at each other in a room with framed pictures on the walls.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 48.195,
+      "asset": 0,
+      "seen": "A woman in a yellow dress stands with arms crossed, while a man in a black suit holds a glass, as black ink splatters around them.",
+      "target": "W"
+    },
+    {
+      "id": 7,
+      "at": 52.605,
+      "asset": 0,
+      "seen": "A person in a yellow jacket stands next to another person in a black outfit, both looking upward as white lines appear to emanate from the ground.",
+      "target": "W"
+    },
+    {
+      "id": 8,
+      "at": 60.165,
+      "asset": 0,
+      "seen": "A woman in a yellow coat stands with her hands raised, while a man in a black suit gestures with clenched fists.",
+      "target": "W"
+    },
+    {
+      "id": 9,
+      "at": 70.245,
+      "asset": 0,
+      "seen": "A man in a black suit stands with his hand on his chest, while a woman in a yellow dress looks at a dog.",
+      "target": "W"
+    },
+    {
+      "id": 10,
+      "at": 75.915,
+      "asset": 0,
+      "seen": "A man in a black suit stands with arms crossed, while a woman in a yellow dress looks up at a floating figure.",
+      "target": "W"
+    },
+    {
+      "id": 11,
+      "at": 85.995,
+      "asset": 0,
+      "seen": "A man in a black suit gestures dramatically while a woman in a yellow dress stands beside him.",
+      "target": "W"
+    },
+    {
+      "id": 12,
+      "at": 92.295,
+      "asset": 0,
+      "seen": "Three framed portraits depict a man in black, a man in white, and a woman in yellow, each with distinct expressions and postures.",
+      "target": "W"
+    },
+    {
+      "id": 13,
+      "at": 97.965,
+      "asset": 0,
+      "seen": "Three figures stand in front of mirrors, each displaying a different expression and gesture.",
+      "target": "W"
+    },
+    {
+      "id": 14,
+      "at": 104.265,
+      "asset": 0,
+      "seen": "A pink and yellow patterned frame with a black border, containing a colorful abstract design.",
+      "target": "W"
+    },
+    {
+      "id": 15,
+      "at": 107.415,
+      "asset": 0,
+      "seen": "A character in a pink outfit stands with arms raised, while another character in a black outfit looks on.",
+      "target": "W"
+    },
+    {
+      "id": 16,
+      "at": 116.865,
+      "asset": 0,
+      "seen": "A character in a black suit with a red cape stands next to another character in a yellow dress, both looking upwards.",
+      "target": "W"
+    },
+    {
+      "id": 17,
+      "at": 129.465,
+      "asset": 0,
+      "seen": "A tall figure in black extends a hand toward a shorter person in yellow, who stands with arms outstretched.",
+      "target": "W"
+    },
+    {
+      "id": 18,
+      "at": 137.025,
+      "asset": 0,
+      "seen": "A man in black and a woman in yellow stand with their arms around each other, surrounded by falling leaves.",
+      "target": "W"
+    },
+    {
+      "id": 19,
+      "at": 140.175,
+      "asset": 0,
+      "seen": "A man in black, hands on head, stands beside a woman in yellow, both within a colorful, swirling background.",
+      "target": "W"
+    },
+    {
+      "id": 20,
+      "at": 149.625,
+      "asset": 0,
+      "seen": "A man in a black suit stands with arms crossed, while a woman in yellow holds a man in white.",
+      "target": "W"
+    },
+    {
+      "id": 21,
+      "at": 158.445,
+      "asset": 0,
+      "seen": "A man in a black suit points at a woman in a yellow dress, while a white goose stands behind them.",
+      "target": "W"
+    },
+    {
+      "id": 22,
+      "at": 169.155,
+      "asset": 0,
+      "seen": "A man in a black suit stands beside a woman in a yellow dress, both facing forward with neutral expressions.",
+      "target": "W"
+    },
+    {
+      "id": 23,
+      "at": 171.675,
+      "asset": 0,
+      "seen": "Two silhouetted figures stand in a room with framed pictures on the walls.",
+      "target": "W"
+    },
+    {
+      "id": 24,
+      "at": 185.535,
+      "asset": 0,
+      "seen": "A bald man in a white shirt and blue shorts sits on grass, gesturing with his hands near a window.",
+      "target": "W"
+    }
+  ]
+}

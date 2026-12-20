@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Cá Đuối v1</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+ <div class="brand"><img src="emblem.png" alt=""><strong>Cá Đuối</strong><small>v1</small></div>
+ <div class="kicker section">SÁNG TẠO</div>
+ <nav>
+  <button data-page="radar" class="selected"><i data-icon="compass"></i> Bắt xu hướng</button>
+  <button data-page="local"><i data-icon="cut"></i> Dựng từ nguồn</button>
+  <button data-page="library"><i data-icon="library"></i> Thư viện<span id="libcount"></span></button>
+  <button data-page="review"><i data-icon="layers"></i> So sánh A/B</button>
+ </nav>
+ <div id="sideRecent"></div>
+ <div class="bottom">
+  <div class="model"><div><span class="liveDot"></span><strong id="modelstatus">AI trên máy</strong></div><span id="modeldetail">Đang kiểm tra…</span></div>
+  <nav><button data-page="settings"><i data-icon="sliders"></i> Thiết lập</button>
+  <button data-act="guide"><i data-icon="help"></i> Hướng dẫn</button></nav>
+ </div>
+</aside>
+<section class="workspace">
+ <header class="top"><div id="crumb"><strong>Bắt xu hướng</strong></div><div class="actions"><button class="quiet" data-act="openLibrary"><i data-icon="folder"></i> Thư mục xuất</button><button class="iconbtn" title="Tùy chỉnh bản dựng" data-act="options" aria-label="Tùy chỉnh bản dựng"><i data-icon="sliders"></i></button></div></header>
+ <div class="scroll" id="scroll"><main id="main"></main></div>
+ <section id="runner" hidden></section>
+</section>
+<dialog id="dialog"></dialog><div id="notice" role="status" hidden></div>
+<script src="lessons.js"></script><script src="review.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,149 @@
+{
+  "split": {
+    "train": [
+      "spring",
+      "more",
+      "sushi",
+      "octo",
+      "glass"
+    ],
+    "validation": [
+      "sintel",
+      "koi",
+      "llama"
+    ],
+    "holdout": [
+      "gallery",
+      "bunny",
+      "steel",
+      "berry"
+    ]
+  },
+  "validation": {
+    "synthetic-valid": [
+      17,
+      18
+    ],
+    "sintel": [
+      17,
+      25
+    ],
+    "koi": [
+      9,
+      16
+    ],
+    "llama": [
+      15,
+      20
+    ]
+  },
+  "original": {
+    "synthetic-valid": [
+      6,
+      18
+    ],
+    "sintel": [
+      9,
+      25
+    ],
+    "koi": [
+      5,
+      16
+    ],
+    "llama": [
+      5,
+      20
+    ],
+    "combined": [
+      100,
+      212
+    ]
+  },
+  "first": {
+    "synthetic-valid": [
+      18,
+      18
+    ],
+    "sintel": [
+      15,
+      25
+    ],
+    "koi": [
+      9,
+      16
+    ],
+    "llama": [
+      14,
+      20
+    ],
+    "combined": [
+      184,
+      212
+    ]
+  },
+  "baseValidation": {
+    "correct": 19,
+    "count": 61,
+    "discards": 0,
+    "sourceScore": 0.38145
+  },
+  "firstValidation": {
+    "correct": 38,
+    "count": 61,
+    "discards": 0,
+    "sourceScore": 0.60098
+  },
+  "candidateValidation": {
+    "correct": 41,
+    "count": 61,
+    "discards": 0,
+    "sourceScore": 0.64076
+  },
+  "seed": 905,
+  "examples": 212,
+  "distribution": [
+    99,
+    74,
+    39
+  ],
+  "bestEpoch": 63,
+  "epochs": 65,
+  "rank": 8,
+  "adapterHash": "cad76cc4a53d1dd7a665dc56e8b2f61c54d12718f9881df35dd4fff6af01e1b1",
+  "firstHash": "0bf14d5c0a6337a96b2e35305186a99ac73d9eb9ea5f6777c9ef09fc437e24ed",
+  "dataHash": {
+    "spring": "ee4d84163655f56bb4ab3dbfe4b9735ea1b28bafe5221b9e0890d2e864f0e1db",
+    "more": "9bfe6b29208c86f22b83067bba14fa08f6fd348bf829f8fe3a65cc10514caacd",
+    "sushi": "a2d9f06b8818b46b4052673527e3f03e6f7c1c04f8dc572bbe591af82cf01930",
+    "octo": "ef96c8c914fd33709a05a3a87ea88c22be549b2a8fcd97f73018e277dc6ac1fb",
+    "glass": "28c431b6040852d933cfdd788d5f4e5c9c2e602b47f8f94b87aed85ee70cce78",
+    "sintel": "5615c45cd1b0d3f651da85cc7de24248a702421cad0fc737990bf5dfcba056a9",
+    "koi": "aac9c457310767cac906f2195480a1948c482a2bdfcef1605b9df1aa7e64c80b",
+    "llama": "b6acc19d9960d088a048b92cbc15d9939bcf26501793372481d9a113757e2da3"
+  },
+  "elapsed": 47.13,
+  "peakMiB": 1342,
+  "forward": {
+    "synthetic-valid": [
+      0.0,
+      0.125
+    ],
+    "sintel": [
+      0.0,
+      0.0
+    ],
+    "koi": [
+      0.0,
+      0.0
+    ],
+    "llama": [
+      0.0,
+      0.0
+    ],
+    "combined": [
+      0.0,
+      0.0
+    ]
+  },
+  "installed": false
+}

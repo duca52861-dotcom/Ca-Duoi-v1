@@ -1,0 +1,22 @@
+[
+  {
+    "epoch": 1,
+    "train": 3.16094,
+    "validation": 2.88948
+  },
+  {
+    "epoch": 2,
+    "train": 2.17578,
+    "validation": 3.07927
+  },
+  {
+    "epoch": 3,
+    "train": 1.22676,
+    "validation": 3.15923
+  },
+  {
+    "epoch": 4,
+    "train": 0.55547,
+    "validation": 3.54737
+  }
+]

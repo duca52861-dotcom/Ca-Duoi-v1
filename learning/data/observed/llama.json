@@ -1,0 +1,153 @@
+{
+  "label": "llama",
+  "source": [
+    {
+      "sha256": "826513349ecf02d83b22f414514704e3bba10ff28fb45408a6cdf6cc57bacc06",
+      "url": "https://studio.blender.org/projects/caminandes-3/pages/credits/",
+      "license": "CC BY 3.0",
+      "author": "Blender Foundation · caminandes.com"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 10.395,
+      "asset": 0,
+      "seen": "A dog chases a bird on a frozen surface, with a horse head nearby.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 15.435,
+      "asset": 0,
+      "seen": "A small, orange, furry creature with a large eye and a wide mouth is standing on a frozen surface, surrounded by penguins and a small plant.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 21.735,
+      "asset": 0,
+      "seen": "A small, white, fluffy character with blue eyes holds a red rose while looking at a larger, brown, furry character in a snowy landscape.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 24.885,
+      "asset": 0,
+      "seen": "A brown dog with sunglasses and a cigarette in its mouth sits next to a small, fluffy creature in a snowy landscape.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 28.035,
+      "asset": 0,
+      "seen": "A camel with closed eyes rests its head on a snowy surface, surrounded by rocks and sparse vegetation.",
+      "target": "C"
+    },
+    {
+      "id": 6,
+      "at": 33.075,
+      "asset": 0,
+      "seen": "A steam locomotive chugs through a snowy landscape, billowing thick white smoke into the bright blue sky.",
+      "target": "W"
+    },
+    {
+      "id": 7,
+      "at": 35.595,
+      "asset": 0,
+      "seen": "A close-up of a cartoon animal with wide eyes and an open mouth, set against a snowy landscape.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 38.115,
+      "asset": 0,
+      "seen": "A small, white, fluffy character with large eyes and a red nose stands on a wooden surface, looking towards the viewer. In the background, a train moves along a snowy track under a bright sky.",
+      "target": "W"
+    },
+    {
+      "id": 9,
+      "at": 43.785,
+      "asset": 0,
+      "seen": "A small, white, penguin-like character with a red beak and feet sits on a snowy surface, looking towards a blurred, fast-moving object in the foreground.",
+      "target": "W"
+    },
+    {
+      "id": 10,
+      "at": 53.865,
+      "asset": 0,
+      "seen": "A brown and white dog stands on a snowy hill, looking at a small, round, black and white creature sitting on a log.",
+      "target": "W"
+    },
+    {
+      "id": 11,
+      "at": 61.425,
+      "asset": 0,
+      "seen": "A large, brown, furry creature with wide eyes gazes downward at a smaller, gray, furry creature with blue eyes, who looks up at a cluster of red fruits.",
+      "target": "W"
+    },
+    {
+      "id": 12,
+      "at": 72.765,
+      "asset": 0,
+      "seen": "A penguin and a horse sit in a wooden crate filled with red berries, set against a snowy backdrop.",
+      "target": "W"
+    },
+    {
+      "id": 13,
+      "at": 82.215,
+      "asset": 0,
+      "seen": "A small, brown, furry creature with a long snout and large eyes is leaping through the air towards a cluster of red berries.",
+      "target": "W"
+    },
+    {
+      "id": 14,
+      "at": 87.255,
+      "asset": 0,
+      "seen": "A small, fluffy penguin chick with a black and white body is being fed by a larger, pinkish creature with a wide-open mouth.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 96.705,
+      "asset": 0,
+      "seen": "Two anthropomorphic animals, one resembling a dog and the other a raccoon, are playfully wrestling in a snowy landscape with mountains in the background.",
+      "target": "W"
+    },
+    {
+      "id": 16,
+      "at": 102.375,
+      "asset": 0,
+      "seen": "A lone figure crouches in deep snow, surrounded by snow-covered rocks and distant trees under a clear sky.",
+      "target": "W"
+    },
+    {
+      "id": 17,
+      "at": 114.975,
+      "asset": 0,
+      "seen": "A small, brown, furry creature with a long snout and large ears sits on a rocky surface, gazing upward against a backdrop of snow-capped mountains under a clear blue sky.",
+      "target": "C"
+    },
+    {
+      "id": 18,
+      "at": 121.905,
+      "asset": 0,
+      "seen": "A group of penguins, each holding a red object, walk across a snowy landscape.",
+      "target": "W"
+    },
+    {
+      "id": 19,
+      "at": 126.315,
+      "asset": 0,
+      "seen": "A golden retriever's snout gently rests on a cluster of red berries, with a fish and wooden elements in the background.",
+      "target": "C"
+    },
+    {
+      "id": 20,
+      "at": 130.095,
+      "asset": 0,
+      "seen": "A camel-like character with large eyes sits beside a penguin, both surrounded by penguins in a snowy landscape.",
+      "target": "W"
+    }
+  ]
+}

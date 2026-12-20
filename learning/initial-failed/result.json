@@ -1,0 +1,190 @@
+{
+  "base": "mlx-community/Qwen3.5-2B-4bit",
+  "modelRevision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+  "task": "shot framing from descriptions",
+  "data": "Original scenarios drafted for this experiment. Labels are editorial choices, not viewer votes.",
+  "labels": "CWX",
+  "config": {
+    "rank": 8,
+    "dropout": 0.0,
+    "scale": 8.0,
+    "keys": [
+      "mlp.up_proj",
+      "mlp.gate_proj",
+      "mlp.down_proj"
+    ]
+  },
+  "epochs": 16,
+  "bestEpoch": 7,
+  "dataHash": {
+    "train": "9eeeef1181a8f05dc9b45a010dafdfa72e14d5ac7856169ba93ac639b1660c4b",
+    "valid": "05bd788bd5a6521361116e31d8bb276c8c87e31b61c1ca1818bcb89233e34c49",
+    "test": "41ef973ca556df79f3a0aa1bd02f9144b6f7eccecd4f41bd0605560ce3ae26df"
+  },
+  "before": {
+    "train": {
+      "count": 120,
+      "correct": 43,
+      "loss": 1.11083,
+      "matrix": [
+        [
+          42,
+          0,
+          0
+        ],
+        [
+          41,
+          1,
+          0
+        ],
+        [
+          36,
+          0,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCWCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+    },
+    "valid": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.06451,
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCC"
+    },
+    "test": {
+      "count": 36,
+      "correct": 12,
+      "loss": 1.19734,
+      "matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+    }
+  },
+  "after": {
+    "train": {
+      "count": 120,
+      "correct": 42,
+      "loss": 1.1049,
+      "matrix": [
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    "valid": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.11692,
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWW"
+    },
+    "test": {
+      "count": 36,
+      "correct": 12,
+      "loss": 1.11623,
+      "matrix": [
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    }
+  },
+  "fullForwardMaxError": {
+    "train": [
+      0.0,
+      0.0
+    ],
+    "valid": [
+      0.0,
+      0.125
+    ],
+    "test": [
+      0.0,
+      0.0
+    ]
+  },
+  "peakMiB": 2279.93,
+  "seconds": 28.69,
+  "adapterHash": "ca9ad0430b39624556301e545be9d3403fc93a52965faf5ae3f7ba2a0a1c09d0",
+  "passed": false
+}

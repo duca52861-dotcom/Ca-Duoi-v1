@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Optional MLX model for writing and review on 16GB+ Macs. Pinned revision, no remote code."""
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+import os,sys,hashlib,json,subprocess as sp,time,shutil
+root=Path(__file__).resolve().parents[1]
+meta=json.loads((root/'setup/metadata/qwen9.json').read_text())
+repo='mlx-community/Qwen3.5-9B-4bit';rev='8b2b98c00a6b4d291155e4890773ca8f769aee53'
+assert meta['id']==repo and meta['sha']==rev
+target=Path.home()/'Library/Application Support/CaDuoi/Models.noindex/Qwen3.5-9B-4bit'
+target.mkdir(exist_ok=True,parents=True)
+assert shutil.disk_usage(target).free>9_000_000_000
+def one(x):
+ n=x['rfilename']
+ if Path(n).name!=n or n=='.gitattributes' or not n.endswith(('.md','.safetensors','.json','.jinja')):return
+ f=target/n;tmp=f.with_suffix(f.suffix+'.part')
+ def good(file):
+  if file.is_symlink() or not file.is_file() or file.stat().st_size!=x['size']:return False
+  if x.get('lfs'):
+   h=hashlib.sha256()
+   with file.open('rb') as stream:
+    for buf in iter(lambda:stream.read(1<<20),b''):h.update(buf)
+   return h.hexdigest()==x['lfs']['sha256']
+  return hashlib.sha1(b'blob '+str(x['size']).encode()+b'\0'+file.read_bytes()).hexdigest()==x['blobId']
+ if tmp.is_symlink() or f.is_symlink():raise SystemExit('Cần tệp thông thường trong thư mục mô hình.')
+ if good(f):return
+ existing=Path.home()/'Library/Application Support/SubVox/Runtime/models/vlm4'/n
+ if good(existing):shutil.copyfile(existing,tmp)
+ url=f'https://huggingface.co/{repo}/resolve/{rev}/{n}'
+ for i in range(4):
+  if good(tmp):break
+  if tmp.exists() and tmp.stat().st_size>=x['size']:tmp.unlink()
+  t=time.time()
+  r=sp.run(['curl','-q','-fsSL','--proto','=https','--proto-redir','=https','--connect-timeout','18','--speed-limit','12000','--speed-time','50','--max-time','3800','--max-filesize',str(x['size']),'-C','-','-o',str(tmp),url],stderr=sp.PIPE)
+  print(n,r.returncode,round(time.time()-t),tmp.stat().st_size if tmp.exists() else 0,flush=True)
+  if r.returncode==33 and tmp.exists():tmp.unlink()
+ if not good(tmp):raise RuntimeError('Không xác minh được '+n)
+ tmp.replace(f)
+with ThreadPoolExecutor(3) as pool:list(pool.map(one,meta['siblings']))
+(target/'verified.json').write_text(json.dumps({'id':repo,'sha':rev,'sizes':{f['rfilename']:f['size'] for f in meta['siblings'] if f['rfilename'].endswith('.safetensors')}}))
+print('ok',target)

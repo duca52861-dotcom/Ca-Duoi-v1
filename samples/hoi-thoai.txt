@@ -1,0 +1,12 @@
+# Đây là dữ liệu tự soạn để thử ứng dụng. Số tim chỉ là ví dụ.
+CHU_DE | CHUYỆN LÀM VIDEO
+TIEU_DE | Đổi góc thu hay đổi mic?
+NGUON | Ví dụ hư cấu
+MO | Mình mới tập quay video ở phòng trọ. Nghe lại cứ thấy tiếng vọng. Mình có nên mua mic ngay không?
+Y | 31 | Thử đứng cạnh tủ quần áo đang mở. Mình thử rồi, khác hẳn lúc đứng giữa phòng.
+DAP | Nhà mình thì kéo rèm dày lại rồi mới thu.
+Y | 82 | Bạn thử kê máy lại gần trước đi. Mình từng để điện thoại xa quá mà tưởng mic hỏng.
+Y | 57 | Nếu phải đi lại khi quay thì mình mới cân nhắc mic cài áo.
+Y | 19 | Mình hay thu riêng giọng sau khi quay xong, chọn lúc đường ngoài nhà vắng xe.
+KET | Mình sẽ ghi cùng một câu ở hai chỗ, để điện thoại cách miệng bằng nhau. Nghe lại hai đoạn rồi mới quyết định mua thêm đồ.
+HOI | Bạn sẽ thử cách nào trước?

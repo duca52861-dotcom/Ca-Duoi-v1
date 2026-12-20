@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "CHU_DE": "CHUYỆN LÀM VIDEO",
+    "TIEU_DE": "Đổi góc thu hay đổi mic?",
+    "NGUON": "Ví dụ hư cấu",
+    "HOI": "Bạn sẽ thử cách nào trước?",
+    "KET": "Mình sẽ ghi cùng một câu ở hai chỗ, để điện thoại cách miệng bằng nhau. Nghe lại hai đoạn rồi mới quyết định mua thêm đồ.",
+    "GHI_CHU": "Bài, phản hồi và số tim đều do người soạn ví dụ đặt ra."
+  },
+  "post": {"id":"p1","text":"Mình mới tập quay video ở phòng trọ. Nghe lại cứ thấy tiếng vọng. Mình có nên mua mic ngay không?"},
+  "replies": [
+    {"id":"r1","parent_id":"p1","text":"Thử đứng cạnh tủ quần áo đang mở. Mình thử rồi, khác hẳn lúc đứng giữa phòng.","likes":31},
+    {"id":"r2","parent_id":"r1","text":"Nhà mình thì kéo rèm dày lại rồi mới thu."},
+    {"id":"r3","parent_id":"p1","text":"Bạn thử kê máy lại gần trước đi. Mình từng để điện thoại xa quá mà tưởng mic hỏng.","likes":82},
+    {"id":"r4","parent_id":"p1","text":"Nếu phải đi lại khi quay thì mình mới cân nhắc mic cài áo.","likes":57},
+    {"id":"r5","parent_id":"p1","text":"Mình hay thu riêng giọng sau khi quay xong, chọn lúc đường ngoài nhà vắng xe.","likes":19}
+  ]
+}

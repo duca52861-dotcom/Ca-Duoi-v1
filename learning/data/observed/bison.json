@@ -1,0 +1,173 @@
+{
+  "label": "bison",
+  "source": [
+    {
+      "sha256": "9af75810e56e2676e8739d50c3edb972e07aabf91f6098e7bb6b429a95bdef72",
+      "url": "https://www.nps.gov/yell/learn/photosmultimedia/vl_bisoncalves.htm",
+      "license": "Public domain · NPS",
+      "author": "NPS/Neal Herbert · National Park Service"
+    },
+    {
+      "sha256": "327e256e2950ae0bdb896dda2f6a80af36eb20662feb91646e94a5ed62c459ab",
+      "url": "https://www.nps.gov/yell/learn/photosmultimedia/vl_bisonwinter.htm",
+      "license": "Public domain · NPS",
+      "author": "NPS/Neal Herbert · National Park Service"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 3.91,
+      "asset": 0,
+      "seen": "A brown bison calf stands beside its mother in a grassy field, surrounded by shrubs and rocks.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 18.53,
+      "asset": 0,
+      "seen": "A brown bison calf stands beside an adult bison in a grassy field with scattered rocks.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 20.57,
+      "asset": 0,
+      "seen": "A brown bison calf grazes near an adult bison in a grassy field with shrubs, under natural daylight.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 22.61,
+      "asset": 0,
+      "seen": "A bison calf grazes near its mother in a grassy field with other bison nearby.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 24.65,
+      "asset": 0,
+      "seen": "A group of bison, including a calf, graze on a grassy hillside in Yellowstone National Park.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 26.69,
+      "asset": 0,
+      "seen": "A group of bison, including a calf, graze on a grassy hillside in Yellowstone National Park.",
+      "target": "W"
+    },
+    {
+      "id": 7,
+      "at": 30.43,
+      "asset": 0,
+      "seen": "In a grassy field, a large brown bison stands near a smaller calf, with another adult bison nearby, all surrounded by shrubs and rocks.",
+      "target": "W"
+    },
+    {
+      "id": 8,
+      "at": 34.17,
+      "asset": 0,
+      "seen": "A brown bison calf grazes on green grass near its mother in a natural landscape.",
+      "target": "W"
+    },
+    {
+      "id": 9,
+      "at": 39.27,
+      "asset": 0,
+      "seen": "A brown bison calf grazes near an adult bison in a grassy field with shrubs, under natural daylight.",
+      "target": "W"
+    },
+    {
+      "id": 10,
+      "at": 42.33,
+      "asset": 0,
+      "seen": "A brown bison calf grazes near its adult in a grassy field with another bison in the background.",
+      "target": "W"
+    },
+    {
+      "id": 11,
+      "at": 46.75,
+      "asset": 0,
+      "seen": "A brown bison calf walks alongside an adult bison in a grassy field with shrubs in the background.",
+      "target": "W"
+    },
+    {
+      "id": 12,
+      "at": 3.23,
+      "asset": 1,
+      "seen": "A close-up of a bison in Yellowstone National Park, its head lowered as it forages through deep snow at Swan Lake Flats.",
+      "target": "C"
+    },
+    {
+      "id": 13,
+      "at": 13.77,
+      "asset": 1,
+      "seen": "A close-up of a bison with snow-covered fur, its head lowered to the ground, in a snowy landscape.",
+      "target": "C"
+    },
+    {
+      "id": 14,
+      "at": 15.81,
+      "asset": 1,
+      "seen": "A brown bison with a thick, shaggy coat is foraging in deep snow, its head lowered to the ground.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 18.53,
+      "asset": 1,
+      "seen": "A brown bison with a thick coat is grazing in deep snow, its head lowered to the ground.",
+      "target": "C"
+    },
+    {
+      "id": 16,
+      "at": 26.35,
+      "asset": 1,
+      "seen": "A close-up of a bison with a thick, dark coat, its head lowered as it forages in the snow at Yellowstone National Park.",
+      "target": "C"
+    },
+    {
+      "id": 17,
+      "at": 28.05,
+      "asset": 1,
+      "seen": "A snow-dusted bison, its fur thick and dark, lowers its head to graze through the snow in a serene winter landscape.",
+      "target": "C"
+    },
+    {
+      "id": 18,
+      "at": 29.75,
+      "asset": 1,
+      "seen": "A bison, covered in snow, lowers its head to graze in a snowy landscape.",
+      "target": "C"
+    },
+    {
+      "id": 19,
+      "at": 32.47,
+      "asset": 1,
+      "seen": "A brown bison with a thick, shaggy coat is foraging in deep snow, its head lowered to the ground, surrounded by a serene, wintry landscape.",
+      "target": "C"
+    },
+    {
+      "id": 20,
+      "at": 34.17,
+      "asset": 1,
+      "seen": "A close-up of a bison with thick, dark fur, its head lowered as it forages in deep snow, capturing the rugged texture of its coat against the stark white landscape.",
+      "target": "C"
+    },
+    {
+      "id": 21,
+      "at": 36.89,
+      "asset": 1,
+      "seen": "A bison with thick, dark fur grazes in a snowy landscape, its head lowered to the ground.",
+      "target": "C"
+    },
+    {
+      "id": 22,
+      "at": 38.59,
+      "asset": 1,
+      "seen": "A brown bison with thick fur is foraging in deep snow, its head lowered to the ground.",
+      "target": "C"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "label": "steel",
+  "source": [
+    {
+      "sha256": "727f3af5a80ae9763426eb8ae9b5559b0a266cf5dc20b9442dd1973f90e26193",
+      "url": "https://mango.blender.org/about/",
+      "license": "CC BY 3.0",
+      "author": "Blender Foundation · mango.blender.org"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 33.705,
+      "asset": 0,
+      "seen": "A man in a dark jacket stands on a bridge, facing another man who is gesturing with his hand raised.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 55.125,
+      "asset": 0,
+      "seen": "A person in a white shirt and headband stands at a table with various items, while another individual in a purple jacket is seated nearby.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 93.555,
+      "asset": 0,
+      "seen": "A person holds a detailed firearm, aiming forward with a focused gaze.",
+      "target": "C"
+    },
+    {
+      "id": 4,
+      "at": 100.485,
+      "asset": 0,
+      "seen": "A man lies on his back, eyes closed, while another figure crouches nearby holding a rifle.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 127.575,
+      "asset": 0,
+      "seen": "A man with gray hair, wearing a dark jacket, stands in a dimly lit room, holding a gun.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 179.235,
+      "asset": 0,
+      "seen": "A woman in a military-style jacket stands beside a man with long hair and a beard, both looking off to the side.",
+      "target": "W"
+    },
+    {
+      "id": 7,
+      "at": 213.255,
+      "asset": 0,
+      "seen": "A person in a white shirt stands beside another in a pink jacket, both facing away from the camera.",
+      "target": "W"
+    },
+    {
+      "id": 8,
+      "at": 223.965,
+      "asset": 0,
+      "seen": "A metallic, intricate robot with multiple articulated limbs stands on a bridge, its complex mechanical structure detailed against a backdrop of trees and buildings.",
+      "target": "W"
+    },
+    {
+      "id": 9,
+      "at": 266.805,
+      "asset": 0,
+      "seen": "A person stands on a bridge, hands clasped, wearing a patterned shirt and dark pants.",
+      "target": "W"
+    },
+    {
+      "id": 10,
+      "at": 285.075,
+      "asset": 0,
+      "seen": "A person in a patterned jacket stands beside a large mechanical figure, both facing away from the camera.",
+      "target": "W"
+    },
+    {
+      "id": 11,
+      "at": 314.055,
+      "asset": 0,
+      "seen": "A man looks at a canal with buildings in the background, where pink text reads \"LOOK CELIA WE HAVE TO FOLLOW OUR PASSIONS.\"",
+      "target": "W"
+    },
+    {
+      "id": 12,
+      "at": 349.335,
+      "asset": 0,
+      "seen": "A man and woman stand facing each other on a bridge, the woman gesturing with her hand towards the man.",
+      "target": "W"
+    },
+    {
+      "id": 13,
+      "at": 395.325,
+      "asset": 0,
+      "seen": "A person with closed eyes leans their head back as a mechanical arm approaches their face.",
+      "target": "C"
+    },
+    {
+      "id": 14,
+      "at": 421.785,
+      "asset": 0,
+      "seen": "A man with glasses and a beard looks down at a glowing green device, while another person is seated nearby.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 452.655,
+      "asset": 0,
+      "seen": "A person in a white hoodie stands with sunglasses hanging from their shirt, looking to the side.",
+      "target": "W"
+    },
+    {
+      "id": 16,
+      "at": 475.965,
+      "asset": 0,
+      "seen": "Four figures in white robes kneel on a dusty floor, facing away from the camera, in a sunlit, cluttered room.",
+      "target": "W"
+    },
+    {
+      "id": 17,
+      "at": 513.135,
+      "asset": 0,
+      "seen": "A young man stands by a canal, looking at a large, intricate mechanical structure beside him.",
+      "target": "W"
+    },
+    {
+      "id": 18,
+      "at": 541.485,
+      "asset": 0,
+      "seen": "A man with glasses and a beard, wearing a lab coat, holds up a mechanical arm in a laboratory filled with electronic equipment and glowing screens.",
+      "target": "C"
+    },
+    {
+      "id": 19,
+      "at": 567.315,
+      "asset": 0,
+      "seen": "A seated individual in a patterned shirt holds a cup, while another person stands nearby in a dimly lit room filled with books and lamps.",
+      "target": "W"
+    },
+    {
+      "id": 20,
+      "at": 596.295,
+      "asset": 0,
+      "seen": "SKIP",
+      "target": "X"
+    },
+    {
+      "id": 21,
+      "at": 618.345,
+      "asset": 0,
+      "seen": "A blue brain model floats amidst abstract orange and black shapes, with text credits visible in the background.",
+      "target": "X"
+    },
+    {
+      "id": 22,
+      "at": 664.335,
+      "asset": 0,
+      "seen": "SKIP",
+      "target": "X"
+    },
+    {
+      "id": 23,
+      "at": 674.415,
+      "asset": 0,
+      "seen": "SKIP",
+      "target": "X"
+    },
+    {
+      "id": 24,
+      "at": 719.775,
+      "asset": 0,
+      "seen": "A person sits amidst a pile of debris, holding an object in their hands.",
+      "target": "W"
+    }
+  ]
+}

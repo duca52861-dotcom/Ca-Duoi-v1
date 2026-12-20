@@ -1,0 +1,8 @@
+from core import *
+from resources import shared_machine,Budget,room,sample
+where=Path(__file__).resolve().parent
+with shared_machine(where,timeout=600) as fd:
+    if sample()['available']<6 or not room('vlm4'):raise Problem('Huấn luyện lời cần ít nhất 6 GiB khả dụng, mức áp lực bình thường.')
+    args=[str(R/'.vlm/bin/python'),'-B','-s','-u',str(where/'tune.py'),*sys.argv[1:]]
+    p=sp.Popen(OFFLINE+args,pass_fds=(fd,))
+    with Budget(where,p,'vlm4',5400):sys.exit(p.wait())

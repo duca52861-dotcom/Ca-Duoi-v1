@@ -1,0 +1,21 @@
+{
+  "fine_tune_type": "lora",
+  "format": "talk",
+  "num_layers": 4,
+  "lora_parameters": {
+    "rank": 8,
+    "scale": 6.0,
+    "dropout": 0.0,
+    "keys": [
+      "mlp.up_proj",
+      "mlp.gate_proj",
+      "mlp.down_proj",
+      "self_attn.q_proj",
+      "self_attn.k_proj",
+      "self_attn.v_proj",
+      "self_attn.o_proj",
+      "linear_attn.out_proj",
+      "linear_attn.in_proj_z"
+    ]
+  }
+}

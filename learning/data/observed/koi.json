@@ -1,0 +1,125 @@
+{
+  "label": "koi",
+  "source": [
+    {
+      "sha256": "1450c482de9e33182b15317ca431b510262f8b92faec72fddad59d9a86c792ba",
+      "url": "https://archive.org/details/4kfreestockfootagegiantcarpfishorangeblackwhite",
+      "license": "CC BY 4.0",
+      "author": "Mário J.R. Matos"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 4.832,
+      "asset": 0,
+      "seen": "A vibrant orange and white koi fish swims gracefully through dark water, its scales shimmering under the light.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 7.675,
+      "asset": 0,
+      "seen": "A vibrant orange and white Koi fish swims gracefully through dark water, its scales shimmering under the light.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 13.929,
+      "asset": 0,
+      "seen": "A large, reddish-brown carp swims gracefully beneath the surface of a dark lake, its scales shimmering with reflections of light.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 18.477,
+      "asset": 0,
+      "seen": "In the dark water, a Koi fish glides gracefully, its vibrant orange and white scales shimmering under the light.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 22.456,
+      "asset": 0,
+      "seen": "Giant carp, Sanke, and Koi fish swim in a lake, their scales reflecting light.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 32.69,
+      "asset": 0,
+      "seen": "A vibrant orange Koi fish swims gracefully beneath a green fern leaf in a dark, reflective pond.",
+      "target": "C"
+    },
+    {
+      "id": 7,
+      "at": 36.101,
+      "asset": 0,
+      "seen": "A vibrant orange and white Koi fish swims gracefully in dark water, its scales shimmering under the light.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 41.217,
+      "asset": 0,
+      "seen": "A vibrant orange and white Koi fish swims gracefully in a dark, reflective pond, its scales shimmering under the water's surface.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 47.471,
+      "asset": 0,
+      "seen": "A vibrant orange and white Koi fish swims gracefully through dark water, its scales shimmering with life.",
+      "target": "W"
+    },
+    {
+      "id": 10,
+      "at": 54.862,
+      "asset": 0,
+      "seen": "A vibrant Sanke Koi fish with white and orange scales glides gracefully through dark water, its fins spread wide.",
+      "target": "W"
+    },
+    {
+      "id": 11,
+      "at": 58.841,
+      "asset": 0,
+      "seen": "A vibrant orange and white koi fish swims gracefully through dark water, its scales shimmering under the light.",
+      "target": "W"
+    },
+    {
+      "id": 12,
+      "at": 61.115,
+      "asset": 0,
+      "seen": "A vibrant Sanke Koi fish with white and orange hues swims gracefully in a dark, reflective pond, its body partially submerged and illuminated by ambient light.",
+      "target": "W"
+    },
+    {
+      "id": 13,
+      "at": 71.349,
+      "asset": 0,
+      "seen": "A vibrant orange and white Koi fish swims gracefully in a dark, reflective pond, its scales shimmering with subtle black speckles.",
+      "target": "C"
+    },
+    {
+      "id": 14,
+      "at": 75.328,
+      "asset": 0,
+      "seen": "A vibrant orange and white koi fish swims gracefully in dark water, its scales shimmering with black spots.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 77.602,
+      "asset": 0,
+      "seen": "A vibrant Sanke Koi fish with orange and white scales swims gracefully in a dark pond, its distinctive black spots adding contrast to its bright coloration.",
+      "target": "W"
+    },
+    {
+      "id": 16,
+      "at": 83.288,
+      "asset": 0,
+      "seen": "A vibrant orange and white koi fish swims gracefully through dark water, its scales shimmering with subtle reflections.",
+      "target": "W"
+    }
+  ]
+}

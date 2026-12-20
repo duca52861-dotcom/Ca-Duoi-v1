@@ -1,0 +1,122 @@
+{
+  "base": "mlx-community/Qwen3.5-4B-4bit",
+  "version": "field4plus",
+  "labels": "CWX",
+  "task": "shot framing from descriptions",
+  "data": "Editorial labels on descriptions and original scenarios. No votes, no target footage.",
+  "dataHash": {
+    "train": "9eeeef1181a8f05dc9b45a010dafdfa72e14d5ac7856169ba93ac639b1660c4b",
+    "valid": "05bd788bd5a6521361116e31d8bb276c8c87e31b61c1ca1818bcb89233e34c49",
+    "practical": "259dd26bfe98d8cc498d2b0ac9a5bf306b875e878517058cbae3e821a07e9993",
+    "test": "41ef973ca556df79f3a0aa1bd02f9144b6f7eccecd4f41bd0605560ce3ae26df"
+  },
+  "before": {
+    "test": {
+      "count": 36,
+      "correct": 13,
+      "loss": 0.92264,
+      "matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          1
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCXCCCC"
+    }
+  },
+  "after": {
+    "test": {
+      "count": 36,
+      "correct": 36,
+      "loss": 0.01875,
+      "matrix": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCWWWWWWWWWWWWXXXXXXXXXXXX"
+    }
+  },
+  "holdout": {
+    "base": {
+      "correct": 20,
+      "count": 80,
+      "discards": 0,
+      "sourceScore": 0.42
+    },
+    "candidate": {
+      "correct": 70,
+      "count": 80,
+      "discards": 1,
+      "sourceScore": 0.87979
+    },
+    "first": {
+      "correct": 63,
+      "count": 80,
+      "discards": 2,
+      "sourceScore": 0.69484
+    }
+  },
+  "passed": true,
+  "seconds": 183.72,
+  "split": {
+    "train": [
+      "spring",
+      "more",
+      "sushi",
+      "octo",
+      "glass",
+      "cast",
+      "wonton",
+      "bee",
+      "bison",
+      "jelly",
+      "bigfin",
+      "comic"
+    ],
+    "validation": [
+      "sintel",
+      "koi",
+      "llama",
+      "heron"
+    ],
+    "holdout": [
+      "gallery",
+      "bunny",
+      "steel",
+      "berry"
+    ]
+  },
+  "adapterHash": "76a34f6390325f26dce4a19bf75ff5efda0d3023b2b34131d5360f0e152b8440",
+  "modelRevision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+  "epochs": 65,
+  "bestEpoch": 41,
+  "rank": 8,
+  "peakMiB": 2850,
+  "examples": 360
+}

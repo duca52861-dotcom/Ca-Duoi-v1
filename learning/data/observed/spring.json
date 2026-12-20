@@ -1,0 +1,188 @@
+{
+  "label": "spring",
+  "source": [
+    {
+      "sha256": "916523651f3d6a38ec98a9f35e48daf7591e21baba473e1d1cf9a7c5dac42031",
+      "url": "https://studio.blender.org/projects/spring/pages/about/",
+      "license": "CC BY 4.0",
+      "author": "Blender Foundation · studio.blender.org"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 12.285,
+      "asset": 0,
+      "seen": "A close-up view of icicles hanging vertically, with a dark, blurred background.",
+      "target": "C"
+    },
+    {
+      "id": 2,
+      "at": 22.995,
+      "asset": 0,
+      "seen": "A mountainous landscape with rugged peaks and a serene lake nestled in the valley below.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 31.815,
+      "asset": 0,
+      "seen": "A rugged mountain peak rises sharply against a backdrop of swirling clouds, with sunlight illuminating parts of the slope.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 55.125,
+      "asset": 0,
+      "seen": "A character in a red jacket holds a small object, looking surprised, with a mountainous backdrop.",
+      "target": "C"
+    },
+    {
+      "id": 5,
+      "at": 58.275,
+      "asset": 0,
+      "seen": "A small, dark creature with large ears and a red collar stands on a rocky surface, facing a person in a red garment who is holding something out.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 64.575,
+      "asset": 0,
+      "seen": "A character with closed eyes and a staff stands in a rocky landscape.",
+      "target": "C"
+    },
+    {
+      "id": 7,
+      "at": 78.435,
+      "asset": 0,
+      "seen": "A lone figure stands atop a grassy hill, silhouetted against a backdrop of rugged mountains and mist.",
+      "target": "W"
+    },
+    {
+      "id": 8,
+      "at": 91.035,
+      "asset": 0,
+      "seen": "A frost-covered plant with drooping branches stands in a dimly lit, misty environment.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 111.195,
+      "asset": 0,
+      "seen": "A small, furry creature with pointed ears stands amidst a rocky, dimly lit environment, holding a stick in its mouth.",
+      "target": "W"
+    },
+    {
+      "id": 10,
+      "at": 117.495,
+      "asset": 0,
+      "seen": "A lone figure stands amidst a desolate, rocky landscape under a dimly lit sky.",
+      "target": "W"
+    },
+    {
+      "id": 11,
+      "at": 120.645,
+      "asset": 0,
+      "seen": "A figure stands in a misty, rocky landscape, facing away from the viewer.",
+      "target": "W"
+    },
+    {
+      "id": 12,
+      "at": 131.355,
+      "asset": 0,
+      "seen": "A small figure in red stands on a rocky surface, holding a staff, looking upward.",
+      "target": "C"
+    },
+    {
+      "id": 13,
+      "at": 145.215,
+      "asset": 0,
+      "seen": "A small figure in red stands on rocky terrain, reaching out toward a large, dark, textured object.",
+      "target": "C"
+    },
+    {
+      "id": 14,
+      "at": 150.885,
+      "asset": 0,
+      "seen": "A character with dark hair and a red garment looks upward, holding a staff-like object in a dimly lit environment.",
+      "target": "C"
+    },
+    {
+      "id": 15,
+      "at": 178.605,
+      "asset": 0,
+      "seen": "A figure stands on a rocky outcrop, holding a staff, with a small creature beside them, under a misty, cavernous sky.",
+      "target": "W"
+    },
+    {
+      "id": 16,
+      "at": 186.795,
+      "asset": 0,
+      "seen": "Two skeletal ribcages are positioned symmetrically, facing each other in a misty blue environment.",
+      "target": "W"
+    },
+    {
+      "id": 17,
+      "at": 215.775,
+      "asset": 0,
+      "seen": "A solitary figure stands amidst a series of large, undulating forms in a dimly lit environment.",
+      "target": "C"
+    },
+    {
+      "id": 18,
+      "at": 232.155,
+      "asset": 0,
+      "seen": "A character in a red garment holds a glowing object with both hands, their gaze fixed on it.",
+      "target": "C"
+    },
+    {
+      "id": 19,
+      "at": 281.295,
+      "asset": 0,
+      "seen": "A character with wide eyes and an open mouth stands in a forest, hands slightly raised.",
+      "target": "C"
+    },
+    {
+      "id": 20,
+      "at": 300.825,
+      "asset": 0,
+      "seen": "A character with braided hair holds a wooden staff, eyes closed, head tilted slightly downward.",
+      "target": "C"
+    },
+    {
+      "id": 21,
+      "at": 313.425,
+      "asset": 0,
+      "seen": "A character with braided hair holds a glowing, ornate staff, its light illuminating their face.",
+      "target": "C"
+    },
+    {
+      "id": 22,
+      "at": 360.045,
+      "asset": 0,
+      "seen": "A still from a film depicts a rugged mountainous landscape with steep cliffs and lush greenery, featuring a cluster of fluffy white clouds nestled in the valley below.",
+      "target": "W"
+    },
+    {
+      "id": 23,
+      "at": 380.205,
+      "asset": 0,
+      "seen": "A large, moss-covered tree trunk stands prominently in a sunlit forest, surrounded by dense foliage and dappled light filtering through the canopy.",
+      "target": "W"
+    },
+    {
+      "id": 24,
+      "at": 387.765,
+      "asset": 0,
+      "seen": "A character in an orange top stands with a staff, gazing at a rocky landscape where another character sits on a rock.",
+      "target": "W"
+    },
+    {
+      "id": 25,
+      "at": 415.485,
+      "asset": 0,
+      "seen": "The sunlit mountain slopes are covered with dense, golden-brown vegetation, creating a textured landscape under a clear blue sky.",
+      "target": "W"
+    }
+  ]
+}

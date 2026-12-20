@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fishing",
+    "name": "Bắt cá · nền vàng",
+    "style": "yellow",
+    "pace": 2.47,
+    "median": 2.47,
+    "changes": 52,
+    "duration": 166.8,
+    "panels": {
+      "samples": 17,
+      "yellow": 15,
+      "white": 0,
+      "cards": 0
+    },
+    "layout": "video",
+    "threshold": 0.235,
+    "version": 1
+  },
+  {
+    "id": "food",
+    "name": "Tô cơm · nền trắng",
+    "style": "clean",
+    "pace": 1.85,
+    "median": 0.68,
+    "changes": 166,
+    "duration": 146.78,
+    "panels": {
+      "samples": 17,
+      "yellow": 1,
+      "white": 13,
+      "cards": 0
+    },
+    "layout": "video",
+    "threshold": 0.235,
+    "version": 1
+  },
+  {
+    "id": "threads",
+    "name": "Thẻ thảo luận",
+    "style": "cinema",
+    "pace": 4.25,
+    "median": null,
+    "changes": 0,
+    "duration": 94.67,
+    "panels": {
+      "samples": 17,
+      "yellow": 2,
+      "white": 0,
+      "cards": 17
+    },
+    "layout": "cards",
+    "threshold": 0.235,
+    "version": 1
+  }
+]

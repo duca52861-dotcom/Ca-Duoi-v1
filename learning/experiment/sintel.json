@@ -1,0 +1,616 @@
+{
+  "source": "Sintel · 25 frames, labels chosen from the contact sheet before classification",
+  "sha256": "3e0640bc6fe3389ca27df8a8370a37cd68b6b05b11433c1d5be04699875ab31a",
+  "base": {
+    "correct": 9,
+    "total": 25,
+    "items": [
+      {
+        "id": 1,
+        "label": "C",
+        "scores": {
+          "C": 0.5617,
+          "W": 0.34069,
+          "X": 0.09761
+        },
+        "target": "X",
+        "seconds": 11.655,
+        "usable": true
+      },
+      {
+        "id": 2,
+        "label": "C",
+        "scores": {
+          "C": 0.83228,
+          "W": 0.0994,
+          "X": 0.06832
+        },
+        "target": "C",
+        "seconds": 62.055,
+        "usable": true
+      },
+      {
+        "id": 3,
+        "label": "C",
+        "scores": {
+          "C": 0.76787,
+          "W": 0.1512,
+          "X": 0.08093
+        },
+        "target": "C",
+        "seconds": 75.285,
+        "usable": true
+      },
+      {
+        "id": 4,
+        "label": "C",
+        "scores": {
+          "C": 0.80233,
+          "W": 0.12304,
+          "X": 0.07463
+        },
+        "target": "C",
+        "seconds": 134.505,
+        "usable": true
+      },
+      {
+        "id": 5,
+        "label": "C",
+        "scores": {
+          "C": 0.81644,
+          "W": 0.09751,
+          "X": 0.08605
+        },
+        "target": "W",
+        "seconds": 169.785,
+        "usable": true
+      },
+      {
+        "id": 6,
+        "label": "C",
+        "scores": {
+          "C": 0.6848,
+          "W": 0.1962,
+          "X": 0.119
+        },
+        "target": "C",
+        "seconds": 183.015,
+        "usable": true
+      },
+      {
+        "id": 7,
+        "label": "C",
+        "scores": {
+          "C": 0.86616,
+          "W": 0.0711,
+          "X": 0.06274
+        },
+        "target": "W",
+        "seconds": 217.035,
+        "usable": true
+      },
+      {
+        "id": 8,
+        "label": "C",
+        "scores": {
+          "C": 0.70331,
+          "W": 0.2015,
+          "X": 0.09518
+        },
+        "target": "W",
+        "seconds": 285.075,
+        "usable": true
+      },
+      {
+        "id": 9,
+        "label": "C",
+        "scores": {
+          "C": 0.7894,
+          "W": 0.13718,
+          "X": 0.07343
+        },
+        "target": "W",
+        "seconds": 300.195,
+        "usable": true
+      },
+      {
+        "id": 10,
+        "label": "C",
+        "scores": {
+          "C": 0.72872,
+          "W": 0.18425,
+          "X": 0.08703
+        },
+        "target": "C",
+        "seconds": 344.925,
+        "usable": true
+      },
+      {
+        "id": 11,
+        "label": "C",
+        "scores": {
+          "C": 0.75456,
+          "W": 0.19078,
+          "X": 0.05466
+        },
+        "target": "W",
+        "seconds": 382.095,
+        "usable": true
+      },
+      {
+        "id": 12,
+        "label": "C",
+        "scores": {
+          "C": 0.73625,
+          "W": 0.18615,
+          "X": 0.0776
+        },
+        "target": "W",
+        "seconds": 391.545,
+        "usable": true
+      },
+      {
+        "id": 13,
+        "label": "C",
+        "scores": {
+          "C": 0.77524,
+          "W": 0.15265,
+          "X": 0.07211
+        },
+        "target": "W",
+        "seconds": 435.015,
+        "usable": true
+      },
+      {
+        "id": 14,
+        "label": "C",
+        "scores": {
+          "C": 0.80597,
+          "W": 0.10908,
+          "X": 0.08495
+        },
+        "target": "C",
+        "seconds": 470.925,
+        "usable": true
+      },
+      {
+        "id": 15,
+        "label": "C",
+        "scores": {
+          "C": 0.77327,
+          "W": 0.13437,
+          "X": 0.09235
+        },
+        "target": "W",
+        "seconds": 504.315,
+        "usable": true
+      },
+      {
+        "id": 16,
+        "label": "C",
+        "scores": {
+          "C": 0.83228,
+          "W": 0.0994,
+          "X": 0.06832
+        },
+        "target": "W",
+        "seconds": 542.745,
+        "usable": true
+      },
+      {
+        "id": 17,
+        "label": "C",
+        "scores": {
+          "C": 0.88356,
+          "W": 0.08218,
+          "X": 0.03426
+        },
+        "target": "W",
+        "seconds": 577.395,
+        "usable": true
+      },
+      {
+        "id": 18,
+        "label": "C",
+        "scores": {
+          "C": 0.80233,
+          "W": 0.12304,
+          "X": 0.07463
+        },
+        "target": "C",
+        "seconds": 608.265,
+        "usable": true
+      },
+      {
+        "id": 19,
+        "label": "C",
+        "scores": {
+          "C": 0.83444,
+          "W": 0.08795,
+          "X": 0.07761
+        },
+        "target": "C",
+        "seconds": 663.705,
+        "usable": true
+      },
+      {
+        "id": 20,
+        "label": "C",
+        "scores": {
+          "C": 0.85803,
+          "W": 0.07981,
+          "X": 0.06216
+        },
+        "target": "C",
+        "seconds": 704.025,
+        "usable": true
+      },
+      {
+        "id": 21,
+        "label": "C",
+        "scores": {
+          "C": 0.74302,
+          "W": 0.18787,
+          "X": 0.06911
+        },
+        "target": "W",
+        "seconds": 715.995,
+        "usable": true
+      },
+      {
+        "id": 22,
+        "label": "C",
+        "scores": {
+          "C": 0.65736,
+          "W": 0.24183,
+          "X": 0.10081
+        },
+        "target": "W",
+        "seconds": 743.085,
+        "usable": true
+      },
+      {
+        "id": 23,
+        "label": "C",
+        "scores": {
+          "C": 0.66415,
+          "W": 0.16792,
+          "X": 0.16792
+        },
+        "target": "X",
+        "seconds": 801.045,
+        "usable": false
+      },
+      {
+        "id": 24,
+        "label": "C",
+        "scores": {
+          "C": 0.80243,
+          "W": 0.13944,
+          "X": 0.05813
+        },
+        "target": "X",
+        "seconds": 836.325,
+        "usable": true
+      },
+      {
+        "id": 25,
+        "label": "C",
+        "scores": {
+          "C": 0.64425,
+          "W": 0.26856,
+          "X": 0.08719
+        },
+        "target": "X",
+        "seconds": 856.485,
+        "usable": true
+      }
+    ]
+  },
+  "lora": {
+    "correct": 17,
+    "total": 25,
+    "items": [
+      {
+        "id": 1,
+        "label": "W",
+        "scores": {
+          "C": 0.00316,
+          "W": 0.99404,
+          "X": 0.00279
+        },
+        "target": "X",
+        "seconds": 11.655,
+        "usable": true
+      },
+      {
+        "id": 2,
+        "label": "C",
+        "scores": {
+          "C": 0.70577,
+          "W": 0.29421,
+          "X": 2e-05
+        },
+        "target": "C",
+        "seconds": 62.055,
+        "usable": true
+      },
+      {
+        "id": 3,
+        "label": "W",
+        "scores": {
+          "C": 0.32081,
+          "W": 0.67916,
+          "X": 2e-05
+        },
+        "target": "C",
+        "seconds": 75.285,
+        "usable": true
+      },
+      {
+        "id": 4,
+        "label": "C",
+        "scores": {
+          "C": 0.96691,
+          "W": 0.03309,
+          "X": 0.0
+        },
+        "target": "C",
+        "seconds": 134.505,
+        "usable": true
+      },
+      {
+        "id": 5,
+        "label": "C",
+        "scores": {
+          "C": 0.99992,
+          "W": 7e-05,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 169.785,
+        "usable": true
+      },
+      {
+        "id": 6,
+        "label": "C",
+        "scores": {
+          "C": 0.92499,
+          "W": 0.06701,
+          "X": 0.008
+        },
+        "target": "C",
+        "seconds": 183.015,
+        "usable": true
+      },
+      {
+        "id": 7,
+        "label": "C",
+        "scores": {
+          "C": 0.99909,
+          "W": 0.00091,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 217.035,
+        "usable": true
+      },
+      {
+        "id": 8,
+        "label": "W",
+        "scores": {
+          "C": 0.13296,
+          "W": 0.86701,
+          "X": 3e-05
+        },
+        "target": "W",
+        "seconds": 285.075,
+        "usable": true
+      },
+      {
+        "id": 9,
+        "label": "W",
+        "scores": {
+          "C": 0.46879,
+          "W": 0.53121,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 300.195,
+        "usable": true
+      },
+      {
+        "id": 10,
+        "label": "C",
+        "scores": {
+          "C": 0.99962,
+          "W": 0.00038,
+          "X": 0.0
+        },
+        "target": "C",
+        "seconds": 344.925,
+        "usable": true
+      },
+      {
+        "id": 11,
+        "label": "W",
+        "scores": {
+          "C": 0.32082,
+          "W": 0.67918,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 382.095,
+        "usable": true
+      },
+      {
+        "id": 12,
+        "label": "W",
+        "scores": {
+          "C": 0.04209,
+          "W": 0.95791,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 391.545,
+        "usable": true
+      },
+      {
+        "id": 13,
+        "label": "W",
+        "scores": {
+          "C": 0.04743,
+          "W": 0.95257,
+          "X": 1e-05
+        },
+        "target": "W",
+        "seconds": 435.015,
+        "usable": true
+      },
+      {
+        "id": 14,
+        "label": "C",
+        "scores": {
+          "C": 0.99919,
+          "W": 0.0008,
+          "X": 1e-05
+        },
+        "target": "C",
+        "seconds": 470.925,
+        "usable": true
+      },
+      {
+        "id": 15,
+        "label": "C",
+        "scores": {
+          "C": 0.67918,
+          "W": 0.32082,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 504.315,
+        "usable": true
+      },
+      {
+        "id": 16,
+        "label": "C",
+        "scores": {
+          "C": 0.99987,
+          "W": 0.00012,
+          "X": 1e-05
+        },
+        "target": "W",
+        "seconds": 542.745,
+        "usable": true
+      },
+      {
+        "id": 17,
+        "label": "W",
+        "scores": {
+          "C": 0.03309,
+          "W": 0.96691,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 577.395,
+        "usable": true
+      },
+      {
+        "id": 18,
+        "label": "C",
+        "scores": {
+          "C": 0.99907,
+          "W": 0.00091,
+          "X": 2e-05
+        },
+        "target": "C",
+        "seconds": 608.265,
+        "usable": true
+      },
+      {
+        "id": 19,
+        "label": "C",
+        "scores": {
+          "C": 0.9985,
+          "W": 0.0015,
+          "X": 0.0
+        },
+        "target": "C",
+        "seconds": 663.705,
+        "usable": true
+      },
+      {
+        "id": 20,
+        "label": "C",
+        "scores": {
+          "C": 0.99478,
+          "W": 0.00522,
+          "X": 0.0
+        },
+        "target": "C",
+        "seconds": 704.025,
+        "usable": true
+      },
+      {
+        "id": 21,
+        "label": "W",
+        "scores": {
+          "C": 0.02033,
+          "W": 0.97967,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 715.995,
+        "usable": true
+      },
+      {
+        "id": 22,
+        "label": "W",
+        "scores": {
+          "C": 0.0017,
+          "W": 0.9983,
+          "X": 0.0
+        },
+        "target": "W",
+        "seconds": 743.085,
+        "usable": true
+      },
+      {
+        "id": 23,
+        "label": "X",
+        "scores": {
+          "C": 0.0,
+          "W": 0.0,
+          "X": 1.0
+        },
+        "target": "X",
+        "seconds": 801.045,
+        "usable": false
+      },
+      {
+        "id": 24,
+        "label": "W",
+        "scores": {
+          "C": 0.01099,
+          "W": 0.98901,
+          "X": 0.0
+        },
+        "target": "X",
+        "seconds": 836.325,
+        "usable": true
+      },
+      {
+        "id": 25,
+        "label": "W",
+        "scores": {
+          "C": 0.18242,
+          "W": 0.81755,
+          "X": 3e-05
+        },
+        "target": "X",
+        "seconds": 856.485,
+        "usable": true
+      }
+    ]
+  }
+}

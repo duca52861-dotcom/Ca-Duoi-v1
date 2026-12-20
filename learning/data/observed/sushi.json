@@ -1,0 +1,96 @@
+{
+  "label": "sushi",
+  "source": [
+    {
+      "sha256": "fe318b0c534c055e11d4288b4e7730d1f3a36d1eb56dba1662fc0cb5ba0a67c3",
+      "url": "https://archive.org/details/SushiPlateAndPersonMakingASushiPlate5Videos",
+      "license": "CC BY 4.0",
+      "author": "Mário J.R. Matos"
+    },
+    {
+      "sha256": "0a279b37a550d9ad22682fa1096a20a55244e146dca45fab2c177ca466878eac",
+      "url": "https://archive.org/details/mariojrmatos_4k_free_stock_footage_sushi_plate_rack_focus",
+      "license": "CC BY 3.0",
+      "author": "Mário J.R. Matos"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 3.91,
+      "asset": 0,
+      "seen": "A hand uses chopsticks to pick up sushi from a blue-rimmed plate filled with various types of sushi, including rolls and nigiri.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 5.61,
+      "asset": 0,
+      "seen": "A hand holds chopsticks poised over a plate of sushi, featuring vibrant rolls and sashimi, with a blurred background suggesting a casual dining setting.",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 9.35,
+      "asset": 0,
+      "seen": "A hand holds a plate of sushi, including a piece of salmon and a roll, with chopsticks poised to pick up a piece.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 11.05,
+      "asset": 0,
+      "seen": "A person in a blue suit holds a plate of sushi with chopsticks, showcasing a variety of colorful pieces including an egg and green vegetables.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 13.43,
+      "asset": 0,
+      "seen": "A hand holds a plate of sushi with chopsticks poised above, featuring vibrant colors and detailed textures.",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 16.49,
+      "asset": 0,
+      "seen": "Three white bowls on a tray, each containing different food items: one with red sauce, another with yellowish contents, and the third with green paste, all with spoons.",
+      "target": "W"
+    },
+    {
+      "id": 7,
+      "at": 20.57,
+      "asset": 0,
+      "seen": "A close-up of a plate filled with sushi rolls, each topped with green garnish and white sauce, arranged neatly on a white rectangular dish.",
+      "target": "C"
+    },
+    {
+      "id": 8,
+      "at": 23.97,
+      "asset": 0,
+      "seen": "A close-up of a plate filled with sushi rolls, each garnished with green herbs and white toppings, arranged neatly on a white rectangular dish.",
+      "target": "C"
+    },
+    {
+      "id": 9,
+      "at": 5.27,
+      "asset": 1,
+      "seen": "A close-up of a sushi plate featuring various rolls with salmon and rice, garnished with green onions, set against a blurred background.",
+      "target": "C"
+    },
+    {
+      "id": 10,
+      "at": 7.99,
+      "asset": 1,
+      "seen": "A plate of sushi rolls with salmon and rice, featuring a rack focus effect that highlights the front pieces while blurring the background.",
+      "target": "C"
+    },
+    {
+      "id": 11,
+      "at": 14.45,
+      "asset": 1,
+      "seen": "A close-up of a sushi plate featuring various rolls and nigiri, with a rack focus effect highlighting the textures and colors of the food.",
+      "target": "C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "label": "comic",
+  "source": [
+    {
+      "sha256": "d01dd5e21524981d7b5ce53ed84fabbaf885d3e791bb5923e3fe85638b8fce57",
+      "url": "https://www.peppercarrot.com/vi/webcomic/ep01_Potion-of-Flight.html",
+      "license": "CC BY 4.0",
+      "author": "David Revoy · www.peppercarrot.com · Dịch Việt · Binh Pham"
+    },
+    {
+      "sha256": "4fb488bf8296593142968b334a41634a2ff46a694d3aed1c26312ad02eb931bf",
+      "url": "https://www.peppercarrot.com/vi/webcomic/ep01_Potion-of-Flight.html",
+      "license": "CC BY 4.0",
+      "author": "David Revoy · www.peppercarrot.com · Dịch Việt · Binh Pham"
+    },
+    {
+      "sha256": "163c1f48f06b21dbc29da068a20f23ca487f94da3af1fd2e2d75e04d8b091383",
+      "url": "https://www.peppercarrot.com/vi/webcomic/ep01_Potion-of-Flight.html",
+      "license": "CC BY 4.0",
+      "author": "David Revoy · www.peppercarrot.com · Dịch Việt · Binh Pham"
+    }
+  ],
+  "frames": [
+    {
+      "id": 1,
+      "at": 0,
+      "asset": 0,
+      "seen": "A witch stirs a bubbling cauldron while a cat sleeps on the counter, with a speech bubble reading \"và cuối cùng là...\" above.",
+      "target": "W"
+    },
+    {
+      "id": 2,
+      "at": 0,
+      "asset": 0,
+      "seen": "A small witch in a pointed hat stands by a bubbling cauldron, with a speech bubble above her head reading \"...mmm chắc chưa đủ rồi.\"",
+      "target": "W"
+    },
+    {
+      "id": 3,
+      "at": 0,
+      "asset": 0,
+      "seen": "A small figure in a pointed hat pours from a jug into a bubbling cauldron, with a broom leaning nearby.",
+      "target": "W"
+    },
+    {
+      "id": 4,
+      "at": 0,
+      "asset": 1,
+      "seen": "A young witch in a pointed hat stands beside a glowing cauldron, her hands clasped, while a small cat looks up at her.",
+      "target": "W"
+    },
+    {
+      "id": 5,
+      "at": 0,
+      "asset": 1,
+      "seen": "A witch in a pointed hat stirs a glowing cauldron while an orange cat beside her speaks, saying \"Không! Đừng có mà nghĩ về việc chạm vào đây.\"",
+      "target": "W"
+    },
+    {
+      "id": 6,
+      "at": 0,
+      "asset": 1,
+      "seen": "A cat leaps into a bubbling cauldron, while a figure in a hat stirs the pot, with magical sparkles flying around.",
+      "target": "W"
+    },
+    {
+      "id": 7,
+      "at": 0,
+      "asset": 2,
+      "seen": "A witch with a glowing wand and a cat on her broomstick, flying through a starry night sky under a checkered flag.",
+      "target": "W"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+export CADUOI_DATA="$PWD/qa/data" CADUOI_MOVIES="$PWD/qa/library" SHORTS_RUNTIME="${SHORTS_RUNTIME:-$HOME/Library/Application Support/SubVox/Runtime}" PYTHONPATH="$PWD/engine:$PWD/engine/src" PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+exec "$SHORTS_RUNTIME/.venv/bin/python" -B -s -u "$@"

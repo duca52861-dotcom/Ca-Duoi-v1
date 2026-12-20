@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "base": 60,
+    "first": 88,
+    "field2": 86
+  },
+  "count": 134,
+  "allWide": 71,
+  "bySource": [
+    {
+      "name": "Tô cơm",
+      "n": 29,
+      "scores": [
+        17,
+        14,
+        17
+      ]
+    },
+    {
+      "name": "Bắt cá",
+      "n": 29,
+      "scores": [
+        9,
+        26,
+        23
+      ]
+    },
+    {
+      "name": "Mì kéo tay",
+      "n": 16,
+      "scores": [
+        8,
+        8,
+        5
+      ]
+    },
+    {
+      "name": "Bánh trứng",
+      "n": 20,
+      "scores": [
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "name": "Cá mập",
+      "n": 18,
+      "scores": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "name": "Elephants Dream",
+      "n": 22,
+      "scores": [
+        8,
+        18,
+        19
+      ]
+    }
+  ]
+}

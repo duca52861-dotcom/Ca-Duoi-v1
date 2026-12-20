@@ -1,0 +1,17 @@
+{
+  "result": {
+    "role": "threads",
+    "duration": 94.67,
+    "cuts": 0,
+    "median": 94.67,
+    "q13": [],
+    "fractionSilent": 0.0
+  },
+  "cuts": [],
+  "silence": [],
+  "settings": {
+    "scene_threshold": 0.235,
+    "quiet_db": -40,
+    "min_seconds": 0.25
+  }
+}

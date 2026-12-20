@@ -1,0 +1,9 @@
+from core import *
+from resources import Budget,shared_machine,sample
+path=Path(__file__).parent.resolve()
+if sys.argv[1:] not in (['fit'],['test']):raise SystemExit('fit | test')
+with shared_machine(path,timeout=1200) as fd:
+    print(sample())
+    if sample()['available']<4.55 or sample()['pressure']!=1:raise Problem('Chờ thêm bộ nhớ.')
+    p=sp.Popen(OFFLINE+[str(R/'.vlm/bin/python'),'-u','-B','-s',str(path/'field4_train.py'),sys.argv[1]],pass_fds=(fd,))
+    with Budget(path,p,'vlm4',1100):sys.exit(p.wait())

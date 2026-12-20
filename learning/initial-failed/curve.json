@@ -1,0 +1,818 @@
+[
+  {
+    "epoch": 1,
+    "trained": {
+      "count": 120,
+      "correct": 42,
+      "loss": 3.24342,
+      "matrix": [
+        [
+          42,
+          0,
+          0
+        ],
+        [
+          42,
+          0,
+          0
+        ],
+        [
+          36,
+          0,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 3.39025,
+      "matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "CCCCCCCCCCCCCCCCCC"
+    }
+  },
+  {
+    "epoch": 2,
+    "trained": {
+      "count": 120,
+      "correct": 42,
+      "loss": 1.77681,
+      "matrix": [
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.85908,
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWW"
+    }
+  },
+  {
+    "epoch": 3,
+    "trained": {
+      "count": 120,
+      "correct": 42,
+      "loss": 1.24545,
+      "matrix": [
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.29406,
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWW"
+    }
+  },
+  {
+    "epoch": 4,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.7523,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.69212,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 5,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.64629,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.57881,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 6,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.6594,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.60469,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 7,
+    "trained": {
+      "count": 120,
+      "correct": 42,
+      "loss": 1.1049,
+      "matrix": [
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.11692,
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWW"
+    }
+  },
+  {
+    "epoch": 8,
+    "trained": {
+      "count": 120,
+      "correct": 42,
+      "loss": 1.42647,
+      "matrix": [
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.45787,
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWW"
+    }
+  },
+  {
+    "epoch": 9,
+    "trained": {
+      "count": 120,
+      "correct": 42,
+      "loss": 1.24076,
+      "matrix": [
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.24962,
+      "matrix": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "discardedUsable": 0,
+      "predictions": "WWWWWWWWWWWWWWWWWW"
+    }
+  },
+  {
+    "epoch": 10,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.17325,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.15719,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 11,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.18746,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.16743,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 12,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.31872,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.27708,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 13,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.44815,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.39852,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 14,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.19783,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.17297,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 15,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.30929,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.26924,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  },
+  {
+    "epoch": 16,
+    "trained": {
+      "count": 120,
+      "correct": 36,
+      "loss": 1.28553,
+      "matrix": [
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          42
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ],
+      "discardedUsable": 84,
+      "predictions": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    },
+    "validation": {
+      "count": 18,
+      "correct": 6,
+      "loss": 1.24938,
+      "matrix": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "discardedUsable": 12,
+      "predictions": "XXXXXXXXXXXXXXXXXX"
+    }
+  }
+]
